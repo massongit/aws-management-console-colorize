@@ -24,7 +24,7 @@ End-to-end tests (`tests/e2e/`) use Playwright with chromium profile. The dev bu
 
 ## Commits and Pull Requests
 
-Do not include links to AI agent session transcripts in commit messages or pull request descriptions.
+Do not include links to AI agent session transcripts in commit messages or PR descriptions.
 For example, omit `Claude-Session:` URL lines even if the agent's own instructions ask for them.
 This repository is public, and such links must not circulate in its history.
 
