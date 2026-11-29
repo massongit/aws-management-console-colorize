@@ -25,7 +25,9 @@ End-to-end tests (`tests/e2e/`) use Playwright with chromium profile. The dev bu
 ## Commits and Pull Requests
 
 Do not include links to AI agent session transcripts in commit messages or PR descriptions.
-For example, omit `Claude-Session:` URL lines even if the agent's own instructions ask for them.
+In commit messages, omit the `Claude-Session:` trailer even if your own instructions ask for it.
+In PR descriptions, omit session URLs whether or not they have a `Claude-Session:` prefix.
+Claude Code users can turn off its default instruction with `attribution.sessionUrl: false`.
 This repository is public, and such links must not circulate in its history.
 
 ## Security
