@@ -15,18 +15,18 @@
         "@octokit/plugin-rest-endpoint-methods": "18.0.0",
         "@playwright/test": "1.65.1",
         "@proofdict/textlint-rule-proofdict": "3.1.2",
-        "@textlint-ja/textlint-rule-no-insert-dropping-sa": "2.0.1",
+        "@textlint-ja/textlint-rule-no-insert-dropping-sa": "2.0.2",
         "@types/chrome": "0.3.7",
         "@types/node": "26.6.6",
         "@types/react": "19.3.0",
         "@types/react-dom": "19.3.0",
         "@wxt-dev/module-react": "1.2.2",
-        "@wxt-dev/storage": "1.3.0",
+        "@wxt-dev/storage": "1.4.0",
         "globals": "17.14.0",
         "prettier": "3.10.1",
-        "rulesync": "43.11.0",
+        "rulesync": "43.12.0",
         "simple-git": "4.1.0",
-        "textlint": "16.1.2",
+        "textlint": "16.1.3",
         "textlint-filter-rule-comments": "1.3.0",
         "textlint-rule-abbr-within-parentheses": "1.0.2",
         "textlint-rule-footnote-order": "1.0.3",
@@ -37,7 +37,7 @@
         "textlint-rule-no-mixed-zenkaku-and-hankaku-alphabet": "1.0.1",
         "textlint-rule-prefer-tari-tari": "1.0.3",
         "textlint-rule-preset-ja-spacing": "3.1.0",
-        "textlint-rule-preset-ja-technical-writing": "12.0.2",
+        "textlint-rule-preset-ja-technical-writing": "12.1.0",
         "textlint-rule-terminology": "5.2.16",
         "tsx": "4.23.15",
         "typescript": "7.0.2",
@@ -254,7 +254,7 @@
 
     "@sindresorhus/merge-streams": ["@sindresorhus/merge-streams@4.0.0", "https://npm.flatt.tech/@sindresorhus/merge-streams/-/merge-streams-4.0.0.tgz", {}, "sha512-tlqY9xq5ukxTUZBmoOp+m61cqwQD5pHJtFY3Mn8CA8ps6yghLH/Hw8UPdqg4OLmFW3IFlcXnQNmo/dh8HzXYIQ=="],
 
-    "@textlint-ja/textlint-rule-no-insert-dropping-sa": ["@textlint-ja/textlint-rule-no-insert-dropping-sa@2.0.1", "https://npm.flatt.tech/@textlint-ja/textlint-rule-no-insert-dropping-sa/-/textlint-rule-no-insert-dropping-sa-2.0.1.tgz", { "dependencies": { "array-find-index": "^1.0.2", "kuromojin": "^3.0.0", "morpheme-match-all": "^2.0.5" } }, "sha512-ayBSq7K54TeA23dJt/oZeC4532+IwJ6J7ejHvbLV3AgdqlyXEC3xkVsBFmxT90sUegWxpzJwu9qBeByfVXR2FA=="],
+    "@textlint-ja/textlint-rule-no-insert-dropping-sa": ["@textlint-ja/textlint-rule-no-insert-dropping-sa@2.0.2", "https://npm.flatt.tech/@textlint-ja/textlint-rule-no-insert-dropping-sa/-/textlint-rule-no-insert-dropping-sa-2.0.2.tgz", { "dependencies": { "array-find-index": "^1.0.2", "kuromojin": "^3.1.0", "morpheme-match-all": "^2.0.5" } }, "sha512-ZLAau3xtPiwtIeQ/SjO6s6yVy9SuID0zteHY0TEmBKsbrEJGOgRv2fcvyvcNx4N9KB+DONcgqhe+6NcClYn3Tg=="],
 
     "@textlint-rule/textlint-rule-no-invalid-control-character": ["@textlint-rule/textlint-rule-no-invalid-control-character@3.0.0", "https://npm.flatt.tech/@textlint-rule/textlint-rule-no-invalid-control-character/-/textlint-rule-no-invalid-control-character-3.0.0.tgz", {}, "sha512-2o9n4z49ntSPtJPlcJtxakyB4dAg2MKSvR9ZCZEHjye0ee27oWYzK6yHz2HjsXQqt9VeCwxNHDOIGIx2CQX0Dw=="],
 
@@ -266,35 +266,35 @@
 
     "@textlint/ast-traverse": ["@textlint/ast-traverse@2.3.5", "https://npm.flatt.tech/@textlint/ast-traverse/-/ast-traverse-2.3.5.tgz", { "dependencies": { "@textlint/ast-node-types": "^4.4.3" } }, "sha512-yo1gIoXDx2bNs1JjC9viRxJpErNsfPtzb585KcVwWxxWmu3tXlT2iz13iKdjj5FMYPJe/PORe7lYqymkSUZ7kg=="],
 
-    "@textlint/config-loader": ["@textlint/config-loader@16.1.2", "https://npm.flatt.tech/@textlint/config-loader/-/config-loader-16.1.2.tgz", { "dependencies": { "@textlint/kernel": "16.1.2", "@textlint/module-interop": "16.1.2", "@textlint/resolver": "16.1.2", "@textlint/types": "16.1.2", "@textlint/utils": "16.1.2", "rc-config-loader": "^4.2.0" } }, "sha512-2C87bpAZoydDxhlK0bAeVdZUW7T64xG9ZqAsJXnQhpSsbQDnof+FtH4Cw7KIB911DS7xnAaAOd8kzqlrvUGgZQ=="],
+    "@textlint/config-loader": ["@textlint/config-loader@16.1.3", "https://npm.flatt.tech/@textlint/config-loader/-/config-loader-16.1.3.tgz", { "dependencies": { "@textlint/kernel": "16.1.3", "@textlint/module-interop": "16.1.3", "@textlint/resolver": "16.1.3", "@textlint/types": "16.1.3", "@textlint/utils": "16.1.3", "rc-config-loader": "^4.2.0" } }, "sha512-0HcSfVFKEP3SovuGjS970azU5jEp50IyvzoR0YYoaYGbhXZIoVZg6GoVJHvGciETVZ7m9veT8HsuTaIqTNraTw=="],
 
-    "@textlint/feature-flag": ["@textlint/feature-flag@16.1.2", "https://npm.flatt.tech/@textlint/feature-flag/-/feature-flag-16.1.2.tgz", {}, "sha512-R5EIyST7iJwCabHyHHjI65VfDggSsfUl6CVndeaGRm1qrBoPdeODDq7tWDEWTsCo8ZrkIGuBaapkWBZKidM7iw=="],
+    "@textlint/feature-flag": ["@textlint/feature-flag@16.1.3", "https://npm.flatt.tech/@textlint/feature-flag/-/feature-flag-16.1.3.tgz", {}, "sha512-a9h8/7aZfDPOTw+GySo5APrTrqAJ/VnKmfzc+9U+hqaxyk+xG2E7kyFlT3RzO6OAVAVhTLwQEJalbs785pWSBA=="],
 
-    "@textlint/fixer-formatter": ["@textlint/fixer-formatter@16.1.2", "https://npm.flatt.tech/@textlint/fixer-formatter/-/fixer-formatter-16.1.2.tgz", { "dependencies": { "@textlint/module-interop": "16.1.2", "@textlint/resolver": "16.1.2", "@textlint/types": "16.1.2", "debug": "^4.4.3", "diff": "^8.0.4" } }, "sha512-qn4vNhwZvJnn/ZDJbp1mJazIlyCQ8q2mFWhgtJX8L+5p9EeYTLZy85eIuEoG9bYvFsm3i6PqkNAXK6W2WrlmjQ=="],
+    "@textlint/fixer-formatter": ["@textlint/fixer-formatter@16.1.3", "https://npm.flatt.tech/@textlint/fixer-formatter/-/fixer-formatter-16.1.3.tgz", { "dependencies": { "@textlint/module-interop": "16.1.3", "@textlint/resolver": "16.1.3", "@textlint/types": "16.1.3", "debug": "^4.4.3", "diff": "^8.0.4" } }, "sha512-F2pQQaMR6amRcL6smf19JkoBAIp8tptJoTeloLUe2IOrP4icoOEtgf7GjQ4QCd8x7CgzuNtn797xrgcXs2/6kg=="],
 
     "@textlint/kernel": ["@textlint/kernel@3.4.5", "https://npm.flatt.tech/@textlint/kernel/-/kernel-3.4.5.tgz", { "dependencies": { "@textlint/ast-node-types": "^4.4.3", "@textlint/ast-tester": "^2.3.5", "@textlint/ast-traverse": "^2.3.5", "@textlint/feature-flag": "^3.3.5", "@textlint/source-code-fixer": "^3.4.5", "@textlint/types": "^1.5.5", "@textlint/utils": "^1.2.5", "debug": "^4.3.1", "deep-equal": "^1.1.1", "map-like": "^2.0.0", "structured-source": "^3.0.2" } }, "sha512-KGeOq4mbjPe3okDtPw7mbnTX/wP66ndmRKAoOz8gOKDIDRlH8nOG/av6k6xbVhdMk9+ZnomqU8jSSYwTZHzAnA=="],
 
-    "@textlint/linter-formatter": ["@textlint/linter-formatter@16.1.2", "https://npm.flatt.tech/@textlint/linter-formatter/-/linter-formatter-16.1.2.tgz", { "dependencies": { "@textlint/module-interop": "16.1.2", "@textlint/resolver": "16.1.2", "@textlint/types": "16.1.2", "debug": "^4.4.3", "js-yaml": "^5.5.0" } }, "sha512-VohYt3nmYw9lQCLADbMw39SsVIOzumEsHPnDUVQdwZ0y/bScFiu2or5uuqvl/Y0jW8gQrFl5OdFC7FaMIBJpgg=="],
+    "@textlint/linter-formatter": ["@textlint/linter-formatter@16.1.3", "https://npm.flatt.tech/@textlint/linter-formatter/-/linter-formatter-16.1.3.tgz", { "dependencies": { "@textlint/module-interop": "16.1.3", "@textlint/resolver": "16.1.3", "@textlint/types": "16.1.3", "debug": "^4.4.3", "js-yaml": "^5.5.0" } }, "sha512-BwJz58W1uQC/tRY3htwC3V/0kuqrIo9QCE023tG948IQHYRkR0+/BcpGpQ+UA8G7P90Ysh/PT4LiwPxuG/MEMw=="],
 
-    "@textlint/markdown-to-ast": ["@textlint/markdown-to-ast@16.1.2", "https://npm.flatt.tech/@textlint/markdown-to-ast/-/markdown-to-ast-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2" } }, "sha512-zasofZ6AmUV/sQ+j5+fakFWllxExZ9RJXK6hg/So9SkD2bTUWW7YCNsE2cBRUeWY3yN0DLsNqLe31jNWF9c3VQ=="],
+    "@textlint/markdown-to-ast": ["@textlint/markdown-to-ast@16.1.3", "https://npm.flatt.tech/@textlint/markdown-to-ast/-/markdown-to-ast-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3" } }, "sha512-y71nzolxuU6RBKlxGVvT8ew+Wi0wh9yXNn6bXfN3Gz4ErjGmaAbFM4klWXEEIQ+sPNwzFv/7FNsctW92BvT1fg=="],
 
-    "@textlint/module-interop": ["@textlint/module-interop@16.1.2", "https://npm.flatt.tech/@textlint/module-interop/-/module-interop-16.1.2.tgz", {}, "sha512-M5wkM5g0FD0ZnjFr88mbVT+7ll3+2UtJEE6vNUBiOSUzaFURCRstrG6KICGVGdatQBePtXwgrB5GApt9hXRr8g=="],
+    "@textlint/module-interop": ["@textlint/module-interop@16.1.3", "https://npm.flatt.tech/@textlint/module-interop/-/module-interop-16.1.3.tgz", {}, "sha512-crr+7P2zX4Q8ZvTdx5socF1qe8wqaHv8RWOtQlJWT34Q1BUFMBFL0U6qtSdxIi+u01wuzW59auCc7KWUrJOeJA=="],
 
     "@textlint/regexp-string-matcher": ["@textlint/regexp-string-matcher@2.0.3", "https://npm.flatt.tech/@textlint/regexp-string-matcher/-/regexp-string-matcher-2.0.3.tgz", {}, "sha512-oLaihTHU+vutFmWOXTJexrIYFTF2f60QMTXQjvWO0/jJmCXQ2yfOq6xic0XO2MjG7A1d0UIk4oBMXTLps3mfsg=="],
 
-    "@textlint/resolver": ["@textlint/resolver@16.1.2", "https://npm.flatt.tech/@textlint/resolver/-/resolver-16.1.2.tgz", {}, "sha512-MuGOLC7TVl15Z9keRHbVHFAEPu0TvWReG5KgLaDPQLqSt+zWrF3tpl8dQ+ZU6LPgXuyxERODg0nmXs+s0x/mjA=="],
+    "@textlint/resolver": ["@textlint/resolver@16.1.3", "https://npm.flatt.tech/@textlint/resolver/-/resolver-16.1.3.tgz", {}, "sha512-bOeZA57uFFLa1LHTGl0dWQlCaqJ9fiFwz7sICre55gCN8r+h8A5DUfbypCpQLaQPtuwWaESaElRYxpFSrtyyZQ=="],
 
     "@textlint/source-code-fixer": ["@textlint/source-code-fixer@3.4.5", "https://npm.flatt.tech/@textlint/source-code-fixer/-/source-code-fixer-3.4.5.tgz", { "dependencies": { "@textlint/types": "^1.5.5", "debug": "^4.3.1" } }, "sha512-YUcBg6zs7H5ycLwWdfv5LHWlBx7iBAQL6vHY2uPw8AMPYgzU6/f91NGBU/QR7/FVw0e7v9zMngcRN1hMOxpFCw=="],
 
-    "@textlint/text-to-ast": ["@textlint/text-to-ast@16.1.2", "https://npm.flatt.tech/@textlint/text-to-ast/-/text-to-ast-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2" } }, "sha512-yfHo+edHAKUb0e1U2rUyvYXs/cVWlyZkjjph7YwkD+QteZpLJt8NQJBScsb6Zgu0VdCK8cDNcGC720yV3BhTtQ=="],
+    "@textlint/text-to-ast": ["@textlint/text-to-ast@16.1.3", "https://npm.flatt.tech/@textlint/text-to-ast/-/text-to-ast-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3" } }, "sha512-O6wT5ko6+jD/MiI17Jk+fXZS42/zQrVJzxeHIs8Sz2wQfHExkL3+zINKdBExbfv/txl9k7vw0Z6e54RTjfbkkw=="],
 
-    "@textlint/textlint-plugin-markdown": ["@textlint/textlint-plugin-markdown@16.1.2", "https://npm.flatt.tech/@textlint/textlint-plugin-markdown/-/textlint-plugin-markdown-16.1.2.tgz", { "dependencies": { "@textlint/markdown-to-ast": "16.1.2", "@textlint/types": "16.1.2" } }, "sha512-hvaBJJiVJ5ScXqprvjadTpt+RXA6qUqLvuXdja5DcsBDhNB/jn2EjMj7Tt+PC4CyvpQemBJoiugvLyu5CUPyZw=="],
+    "@textlint/textlint-plugin-markdown": ["@textlint/textlint-plugin-markdown@16.1.3", "https://npm.flatt.tech/@textlint/textlint-plugin-markdown/-/textlint-plugin-markdown-16.1.3.tgz", { "dependencies": { "@textlint/markdown-to-ast": "16.1.3", "@textlint/types": "16.1.3" } }, "sha512-50/Em75JV9MngQBKOPb7pZtlaefGseYl2NCgtIK0Z3bYiwRUARWdRNZ3/kN7w3dXHqw6JX7KIwmILFjsSnt8fA=="],
 
-    "@textlint/textlint-plugin-text": ["@textlint/textlint-plugin-text@16.1.2", "https://npm.flatt.tech/@textlint/textlint-plugin-text/-/textlint-plugin-text-16.1.2.tgz", { "dependencies": { "@textlint/text-to-ast": "16.1.2", "@textlint/types": "16.1.2" } }, "sha512-aPxzsDV4NT8LFCKHEb4cqH7l/I7ouaZOIG/EjgFZcw4sc7GQkE5SY+S0JBqq1QFCosm2qTM5ND1QkaUD+jxNLw=="],
+    "@textlint/textlint-plugin-text": ["@textlint/textlint-plugin-text@16.1.3", "https://npm.flatt.tech/@textlint/textlint-plugin-text/-/textlint-plugin-text-16.1.3.tgz", { "dependencies": { "@textlint/text-to-ast": "16.1.3", "@textlint/types": "16.1.3" } }, "sha512-/s+WzriM8+Y+iuH4+bVBJYHu6vzTW8caWKx0nW+pEThng83LxKZ+PekIS/sgaZ//Qhh3d7dBJK3Bo1Y0ymiVlA=="],
 
     "@textlint/types": ["@textlint/types@1.5.5", "https://npm.flatt.tech/@textlint/types/-/types-1.5.5.tgz", { "dependencies": { "@textlint/ast-node-types": "^4.4.3" } }, "sha512-80P6fcqgsG9bP6JgR6W/E/oIx+71pplaicYCvvB4vMIeGk0OnWls4Q21kCpDYmq/C/ABtZ/Gy/Ov/8ExQPeQ7A=="],
 
-    "@textlint/utils": ["@textlint/utils@16.1.2", "https://npm.flatt.tech/@textlint/utils/-/utils-16.1.2.tgz", {}, "sha512-R0I+oe3PonncR1CZ9HFhWv33bY+kUrOLDKRfcyVgaVMtG30eba1zYrWhuSMCoiYr6M4L1+NxTv+w0PgEDXRugQ=="],
+    "@textlint/utils": ["@textlint/utils@16.1.3", "https://npm.flatt.tech/@textlint/utils/-/utils-16.1.3.tgz", {}, "sha512-9ZU/rfeuqa7/BIACLsCa69kk1h2+mXQAKXZXl9vZOjBvqihgYXB/nZFvhEuUex7nOZZZ2tpHS2FnqbpdZ82KaA=="],
 
     "@toon-format/toon": ["@toon-format/toon@4.4.0", "https://npm.flatt.tech/@toon-format/toon/-/toon-4.4.0.tgz", {}, "sha512-A6UcsVoWbNdhdLNhJbe6JpRlocmf/DZGG57fur3bd8oQtsjBaKWo2hHbOU2zTuy+byUmLIOyP1xJeitopCZzpQ=="],
 
@@ -315,8 +315,6 @@
     "@types/mdast": ["@types/mdast@3.0.15", "https://npm.flatt.tech/@types/mdast/-/mdast-3.0.15.tgz", { "dependencies": { "@types/unist": "^2" } }, "sha512-LnwD+mUEfxWMa1QpDraczIn6k0Ee3SMicuYSSzS6ZYl2gKS09EClnJYGd8Du6rfc5r/GZEk5o1mRb8TaTj03sQ=="],
 
     "@types/minimatch": ["@types/minimatch@5.1.2", "https://npm.flatt.tech/@types/minimatch/-/minimatch-5.1.2.tgz", {}, "sha512-K0VQKziLUWkVKiRVrx4a40iPaxTUefQmjtkQofBkYRcoaaL/8rhwDWww9qWbrgicNOgnpIsMxyNIUM4+n6dUIA=="],
-
-    "@types/mocha": ["@types/mocha@10.0.10", "https://npm.flatt.tech/@types/mocha/-/mocha-10.0.10.tgz", {}, "sha512-xPyYSz1cMPnJQhl0CLMH68j3gprKZaTjG3s5Vi+fDgx+uhG9NOXwbVt52eFS8ECyXhyKcjDLCBEqBExKuiZb7Q=="],
 
     "@types/node": ["@types/node@26.6.6", "https://npm.flatt.tech/@types/node/-/node-26.6.6.tgz", { "dependencies": { "undici-types": "~8.9.0" } }, "sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog=="],
 
@@ -378,7 +376,7 @@
 
     "@wxt-dev/module-react": ["@wxt-dev/module-react@1.2.2", "https://npm.flatt.tech/@wxt-dev/module-react/-/module-react-1.2.2.tgz", { "dependencies": { "@vitejs/plugin-react": "^4.4.1 || ^5.0.0 || ^6.0.0" }, "peerDependencies": { "vite": "^5.4.19 || ^6.3.4 || ^7.0.0 || ^8.0.0-0", "wxt": ">=0.19.16" } }, "sha512-+lRLi1r9dAXpLySWSIWHLJ1h/nFzR20iQnx3RNrKyA6oJg4+ClOluVXozHjfPg9Okfy/umtffiOopGayASrg6w=="],
 
-    "@wxt-dev/storage": ["@wxt-dev/storage@1.3.0", "https://npm.flatt.tech/@wxt-dev/storage/-/storage-1.3.0.tgz", { "dependencies": { "@wxt-dev/browser": ">=0.1", "superlock": "^1.3.2" } }, "sha512-egzUSlRwOVxtZmX9io1/OwRF5Bo3orKnm/ydjpgf5H8VB//neAqUo0Br1jVmnNfSKMulk2C0sj6wRVC5yFRlSg=="],
+    "@wxt-dev/storage": ["@wxt-dev/storage@1.4.0", "https://npm.flatt.tech/@wxt-dev/storage/-/storage-1.4.0.tgz", { "dependencies": { "@wxt-dev/browser": ">=0.1", "superlock": "^1.3.2" } }, "sha512-nhJMgP/AO9YR7PPTOj+a0+xbr+5fxjyBghq3mImlRms+Dcxhy/e9kdYtviMgtSUIdKG0cWC9I87u5ajPQ4/2qA=="],
 
     "accepts": ["accepts@2.0.0", "https://npm.flatt.tech/accepts/-/accepts-2.0.0.tgz", { "dependencies": { "mime-types": "^3.0.0", "negotiator": "^1.0.0" } }, "sha512-5cvg6CtKwfgdmVqY1WIiXKc3Q1bkRqGLi+2W/6ao+6Y7gu/RCwRuAhGEzh5B4KlszSuTLgZYuqFqo5bImjNKng=="],
 
@@ -850,9 +848,9 @@
 
     "kind-of": ["kind-of@6.0.3", "https://npm.flatt.tech/kind-of/-/kind-of-6.0.3.tgz", {}, "sha512-dcS1ul+9tmeD95T+x28/ehLgd9mENa3LsvDTtzm3vyBEO7RPptvAD+t44WVXaUjTBRcrpFeFlC8WCruUR456hw=="],
 
-    "kuromoji": ["kuromoji@0.1.2", "https://npm.flatt.tech/kuromoji/-/kuromoji-0.1.2.tgz", { "dependencies": { "async": "^2.0.1", "doublearray": "0.0.2", "zlibjs": "^0.3.1" } }, "sha512-V0dUf+C2LpcPEXhoHLMAop/bOht16Dyr+mDiIE39yX3vqau7p80De/koFqpiTcL1zzdZlc3xuHZ8u5gjYRfFaQ=="],
+    "kuromoji": ["kuromoji@0.1.1", "https://npm.flatt.tech/kuromoji/-/kuromoji-0.1.1.tgz", { "dependencies": { "async": "^2.0.1", "doublearray": "0.0.2", "zlibjs": "^0.2.0" } }, "sha512-B7ctEuhoYzRDbgsRn/3NQVee/Q4WRFVuCxkYtnQLl+t/5tw2f7JL0GQH/CQQ3gqlaEvBJgfnGNA6st09wmqkRA=="],
 
-    "kuromojin": ["kuromojin@3.0.1", "https://npm.flatt.tech/kuromojin/-/kuromojin-3.0.1.tgz", { "dependencies": { "@kvs/env": "^2.1.3", "kuromoji": "0.1.2", "lru_map": "^0.4.1" } }, "sha512-E4rLmbTid8ZGH8Fw421UXvfgCe0IXGFKhUw/IosBVW6ootxVGKGbtb0UPQAvPswgsXX/8UuPiE+amz1NN11Uzg=="],
+    "kuromojin": ["kuromojin@3.1.0", "https://npm.flatt.tech/kuromojin/-/kuromojin-3.1.0.tgz", {}, "sha512-czp55A9IINhX8uGjD5zE9IKr+/oy4q8mUtUQi/xUkUkE93ER3COB92PONzX0CHiY4mrzjyuPeTg2swn7mUWEkg=="],
 
     "levn": ["levn@0.4.1", "https://npm.flatt.tech/levn/-/levn-0.4.1.tgz", { "dependencies": { "prelude-ls": "^1.2.1", "type-check": "~0.4.0" } }, "sha512-+bT2uH4E5LGE7h/n3evcS/sQlJXCpIp6ym8OWJ5eV6+67Dsql/LaaT7qJBAt2rzfoa/5QBGBhxDix1dMt2kQKQ=="],
 
@@ -1144,7 +1142,7 @@
 
     "router": ["router@2.2.0", "https://npm.flatt.tech/router/-/router-2.2.0.tgz", { "dependencies": { "debug": "^4.4.0", "depd": "^2.0.0", "is-promise": "^4.0.0", "parseurl": "^1.3.3", "path-to-regexp": "^8.0.0" } }, "sha512-nLTrUKm2UyiL7rlhapu/Zl45FwNgkZGaCpZbIHajDYgwlJCOzLSk+cIPAnsEqV955GjILJnKbdQC1nVPz+gAYQ=="],
 
-    "rulesync": ["rulesync@43.11.0", "https://npm.flatt.tech/rulesync/-/rulesync-43.11.0.tgz", { "dependencies": { "@inquirer/checkbox": "5.3.0", "@modelcontextprotocol/sdk": "1.32.2", "@octokit/request-error": "7.1.2", "@octokit/rest": "22.0.1", "@toon-format/toon": "4.4.0", "chokidar": "6.0.0", "commander": "15.1.0", "es-toolkit": "1.53.2", "globby": "16.2.4", "gray-matter": "4.0.3", "js-yaml": "5.5.0", "jsonc-parser": "3.3.1", "minisearch": "7.2.0", "smol-toml": "1.9.1", "zod": "4.6.7" }, "bin": { "rulesync": "dist/cli/index.js" } }, "sha512-P9YtvLVkUsSAfdU2zvh2CFGkikTT3/frT5dajHU+S1YoYxsd+NHF9sjN2f7jSWAbKMXKRWBLw75g4vobCClZYQ=="],
+    "rulesync": ["rulesync@43.12.0", "https://npm.flatt.tech/rulesync/-/rulesync-43.12.0.tgz", { "dependencies": { "@inquirer/checkbox": "5.3.0", "@modelcontextprotocol/sdk": "1.32.2", "@octokit/request-error": "7.1.2", "@octokit/rest": "22.0.1", "@toon-format/toon": "4.4.0", "chokidar": "6.0.0", "commander": "15.1.0", "es-toolkit": "1.53.2", "globby": "16.2.4", "gray-matter": "4.0.3", "js-yaml": "5.5.0", "jsonc-parser": "3.3.1", "minisearch": "7.2.0", "smol-toml": "1.9.1", "zod": "4.6.7" }, "bin": { "rulesync": "dist/cli/index.js" } }, "sha512-blJFbERhKS7NeZKaxyBQOZj0YO3jQALIZwS2vWuV8yhA0elFkA/DJ1xtnp8LUG/SBBo6xrNHpIuAlUKx3trmoA=="],
 
     "run-parallel": ["run-parallel@1.2.0", "https://npm.flatt.tech/run-parallel/-/run-parallel-1.2.0.tgz", { "dependencies": { "queue-microtask": "^1.2.2" } }, "sha512-5l4VyZR86LZ/lDxZTR6jqL8AFE2S0IFLMP26AbjsLVADxHdhB/c0GUsH+y39UfCi3dzz8OlQuPmnaJOMoDHQBA=="],
 
@@ -1234,7 +1232,7 @@
 
     "tasuku": ["tasuku@2.3.0", "https://npm.flatt.tech/tasuku/-/tasuku-2.3.0.tgz", {}, "sha512-9Jtk+XAnttslCw4i9RceSZGr2PT5TLn0vUyWnoP2SdlSYzkiYRY6kB5qnPi5IQ/Em8e4oBow1rpaA39iijTIrA=="],
 
-    "textlint": ["textlint@16.1.2", "https://npm.flatt.tech/textlint/-/textlint-16.1.2.tgz", { "dependencies": { "@modelcontextprotocol/server": "^2.4.0", "@textlint/config-loader": "16.1.2", "@textlint/feature-flag": "16.1.2", "@textlint/fixer-formatter": "16.1.2", "@textlint/kernel": "16.1.2", "@textlint/linter-formatter": "16.1.2", "@textlint/module-interop": "16.1.2", "@textlint/resolver": "16.1.2", "@textlint/textlint-plugin-markdown": "16.1.2", "@textlint/textlint-plugin-text": "16.1.2", "@textlint/types": "16.1.2", "@textlint/utils": "16.1.2", "debug": "^4.4.3", "file-entry-cache": "^10.1.4", "glob": "^13.0.7", "optionator": "^0.9.4", "path-to-glob-pattern": "^2.0.1", "zod": "^4.6.7" }, "bin": { "textlint": "bin/textlint.js" } }, "sha512-gXfwB+PsMOw13AbhSxe8eWNuYDgNtPo6EZ0JMcqStK9Y2VYizPBr91hLQZDIKDRJ3HPgNzSp7DC7BVR2pDJ1TQ=="],
+    "textlint": ["textlint@16.1.3", "https://npm.flatt.tech/textlint/-/textlint-16.1.3.tgz", { "dependencies": { "@modelcontextprotocol/server": "^2.4.0", "@textlint/config-loader": "16.1.3", "@textlint/feature-flag": "16.1.3", "@textlint/fixer-formatter": "16.1.3", "@textlint/kernel": "16.1.3", "@textlint/linter-formatter": "16.1.3", "@textlint/module-interop": "16.1.3", "@textlint/resolver": "16.1.3", "@textlint/textlint-plugin-markdown": "16.1.3", "@textlint/textlint-plugin-text": "16.1.3", "@textlint/types": "16.1.3", "@textlint/utils": "16.1.3", "debug": "^4.4.3", "file-entry-cache": "^10.1.4", "glob": "^13.0.7", "optionator": "^0.9.4", "path-to-glob-pattern": "^2.0.1", "zod": "^4.6.7" }, "bin": { "textlint": "bin/textlint.js" } }, "sha512-jlLTSH2aXiKerM+5XELiqtFuxyrKnXVbib+FmizzKajos72OyYUfj8Sj8P+ewt1gDmI9BgWp//ex93bNyjzE1Q=="],
 
     "textlint-filter-rule-comments": ["textlint-filter-rule-comments@1.3.0", "https://npm.flatt.tech/textlint-filter-rule-comments/-/textlint-filter-rule-comments-1.3.0.tgz", {}, "sha512-kSk/XcZYKYe4sb44XhYAYPeMFtqKJIMtcju/jwyZxpkn8gRuRMZ4+rB0wJmGRrD0c8tx3hHDAH1JY9ccahMKcA=="],
 
@@ -1252,11 +1250,11 @@
 
     "textlint-rule-ja-nakaguro-or-halfwidth-space-between-katakana": ["textlint-rule-ja-nakaguro-or-halfwidth-space-between-katakana@3.1.0", "https://npm.flatt.tech/textlint-rule-ja-nakaguro-or-halfwidth-space-between-katakana/-/textlint-rule-ja-nakaguro-or-halfwidth-space-between-katakana-3.1.0.tgz", { "dependencies": { "textlint-rule-helper": "^2.2.4" } }, "sha512-yHI/jAp31yTLqdQWRoC49zjFK8x0LmW88s2NKcjWppuRuw2pHSDF0oI09g5hjwkqgeui127ykDcdXtVSTDBf1g=="],
 
-    "textlint-rule-ja-no-abusage": ["textlint-rule-ja-no-abusage@3.0.0", "https://npm.flatt.tech/textlint-rule-ja-no-abusage/-/textlint-rule-ja-no-abusage-3.0.0.tgz", { "dependencies": { "kuromojin": "^3.0.0", "morpheme-match-textlint": "^2.0.6", "textlint-rule-prh": "^5.3.0" } }, "sha512-DIqPZgYTwTsvjX6Bgj7GA8vlwGMObagJpNoUtkucOaoy7E7GwUOL+knqFjcTtlkWSmoKpIkw5OWW5CV3kivlfQ=="],
+    "textlint-rule-ja-no-abusage": ["textlint-rule-ja-no-abusage@3.0.1", "https://npm.flatt.tech/textlint-rule-ja-no-abusage/-/textlint-rule-ja-no-abusage-3.0.1.tgz", { "dependencies": { "kuromojin": "^3.1.0", "morpheme-match-textlint": "^2.0.6", "textlint-rule-prh": "^5.3.0" } }, "sha512-fcKUbRGOm5gNUUIJQjAQ+sNxSVA9na9RCTjPqEnhRIUl14WIuZTAkZnN+AaWlXZnjjvTVvZaduUuAPAR/rajug=="],
 
     "textlint-rule-ja-no-mixed-period": ["textlint-rule-ja-no-mixed-period@3.0.2", "https://npm.flatt.tech/textlint-rule-ja-no-mixed-period/-/textlint-rule-ja-no-mixed-period-3.0.2.tgz", { "dependencies": { "check-ends-with-period": "^3.0.2", "textlint-rule-helper": "^2.2.4" } }, "sha512-/WHRvbAXPJxjDAmVYjIp5qBHPS7Uqv3H+fH0oGMWzujEV4n2URtXmxqTUv7nd4giTRqeV2yuMZWYRRgA9Mh0Sg=="],
 
-    "textlint-rule-ja-no-redundant-expression": ["textlint-rule-ja-no-redundant-expression@4.0.1", "https://npm.flatt.tech/textlint-rule-ja-no-redundant-expression/-/textlint-rule-ja-no-redundant-expression-4.0.1.tgz", { "dependencies": { "@textlint/regexp-string-matcher": "^1.1.0", "kuromojin": "^3.0.0", "morpheme-match": "^2.0.4", "morpheme-match-all": "^2.0.5", "textlint-rule-helper": "^2.2.1", "textlint-util-to-string": "^3.1.1" } }, "sha512-r8Qe6S7u9N97wD0gcrASqBUdZs5CMEVlgc8Ul+D2NQFiOi1BoseOMo5I9yUsEZMAL46yh/eaw9+EWz6IDlPWeA=="],
+    "textlint-rule-ja-no-redundant-expression": ["textlint-rule-ja-no-redundant-expression@4.0.2", "https://npm.flatt.tech/textlint-rule-ja-no-redundant-expression/-/textlint-rule-ja-no-redundant-expression-4.0.2.tgz", { "dependencies": { "@textlint/regexp-string-matcher": "^1.1.0", "kuromojin": "^3.1.0", "morpheme-match": "^2.0.4", "morpheme-match-all": "^2.0.5", "textlint-rule-helper": "^2.6.0", "textlint-util-to-string": "^3.3.4" } }, "sha512-x3F3aBIlUs24mxpWBfgEcMbgOyyeA/lPA2PwAw7b13Ss62Z2aY7T/j45RxCA0jnjRRF8STwB/wkijEZM2uOoPw=="],
 
     "textlint-rule-ja-no-space-around-parentheses": ["textlint-rule-ja-no-space-around-parentheses@3.1.0", "https://npm.flatt.tech/textlint-rule-ja-no-space-around-parentheses/-/textlint-rule-ja-no-space-around-parentheses-3.1.0.tgz", { "dependencies": { "textlint-rule-helper": "^2.2.4" } }, "sha512-vQBBDY+Ey79dwpTWq70/RvB4dD2aP82Sn+RtZVM6iIWFzJX3+zDVTgGRc39XSvtUKUYkYEO02k7ODpMe32ijSw=="],
 
@@ -1266,7 +1264,7 @@
 
     "textlint-rule-ja-no-successive-word": ["textlint-rule-ja-no-successive-word@2.1.0", "https://npm.flatt.tech/textlint-rule-ja-no-successive-word/-/textlint-rule-ja-no-successive-word-2.1.0.tgz", { "dependencies": { "@textlint/regexp-string-matcher": "^1.1.0", "kuromojin": "^3.0.0" } }, "sha512-c9DVpR6kk9DuVi8yysR/lay4wEwHisBoyR648fTbePb/NDpKjJo/XpltcjD73KgpJysZNt0SKBd6PZT12tB09Q=="],
 
-    "textlint-rule-ja-no-weak-phrase": ["textlint-rule-ja-no-weak-phrase@2.0.0", "https://npm.flatt.tech/textlint-rule-ja-no-weak-phrase/-/textlint-rule-ja-no-weak-phrase-2.0.0.tgz", { "dependencies": { "kuromojin": "^3.0.0", "morpheme-match": "^2.0.4", "morpheme-match-all": "^2.0.5" } }, "sha512-jZ1/3VnE8Bz/p0CCe/+BVOmWE1cZwpDkjKb6hnq39nGk3OD4XPW7biYavK/4/mZhk4bh2+Vtu1xV26lg8d+vBw=="],
+    "textlint-rule-ja-no-weak-phrase": ["textlint-rule-ja-no-weak-phrase@2.0.1", "https://npm.flatt.tech/textlint-rule-ja-no-weak-phrase/-/textlint-rule-ja-no-weak-phrase-2.0.1.tgz", { "dependencies": { "kuromojin": "^3.1.0", "morpheme-match": "^2.0.4", "morpheme-match-all": "^2.0.5" } }, "sha512-PzyudFjnYQKTxzvMBJXqPPrqwoe5zt05pJ9emOg++WiYYu6ZsIPflq6lQH1nd896DcOjFdknQsPbOH7kdDYyoA=="],
 
     "textlint-rule-ja-space-after-exclamation": ["textlint-rule-ja-space-after-exclamation@3.1.0", "https://npm.flatt.tech/textlint-rule-ja-space-after-exclamation/-/textlint-rule-ja-space-after-exclamation-3.1.0.tgz", { "dependencies": { "textlint-rule-helper": "^2.2.4" } }, "sha512-Zp8/9FkwXnbcWcT7y8NLb6AkTO8x/GEXGml1woThBKyBkLGR9Rqo3y/7gG6lWbrp0xGJsa53jxvpilndANcDfQ=="],
 
@@ -1288,19 +1286,19 @@
 
     "textlint-rule-max-kanji-continuous-len": ["textlint-rule-max-kanji-continuous-len@1.1.1", "https://npm.flatt.tech/textlint-rule-max-kanji-continuous-len/-/textlint-rule-max-kanji-continuous-len-1.1.1.tgz", { "dependencies": { "match-index": "^1.0.1", "textlint-rule-helper": "^2.0.0" } }, "sha512-os+p7dS9Op4PtZV7B9/wnzN5qpDO2WR2kj7nTnqEPbApS06AXX+qf5eH3fKdm4blzUCcPF5ozMN8zbs3AJUAug=="],
 
-    "textlint-rule-max-ten": ["textlint-rule-max-ten@5.0.0", "https://npm.flatt.tech/textlint-rule-max-ten/-/textlint-rule-max-ten-5.0.0.tgz", { "dependencies": { "kuromojin": "^3.0.0", "sentence-splitter": "^5.0.0", "textlint-rule-helper": "^2.3.1", "textlint-util-to-string": "^3.3.4" } }, "sha512-EWOvbEa3Ukxz0+GAUEJ91DYFSC3IkyJ10dBcsU6VlL33k1BvTRoFr3m26w6upnXJffXQUI70Etn39I++2duyhA=="],
+    "textlint-rule-max-ten": ["textlint-rule-max-ten@5.0.1", "https://npm.flatt.tech/textlint-rule-max-ten/-/textlint-rule-max-ten-5.0.1.tgz", { "dependencies": { "kuromojin": "^3.1.0", "sentence-splitter": "^5.1.0", "textlint-rule-helper": "^2.6.0", "textlint-util-to-string": "^3.3.5" } }, "sha512-G15kd67NJHoJXhyivKcdlEETkZKrX3h8MzLJJCXSc02jSNLKcmvdY18sRJokYuVlLDuST6lUDUJ2aROwcXABWQ=="],
 
     "textlint-rule-no-dead-link": ["textlint-rule-no-dead-link@6.2.3", "https://npm.flatt.tech/textlint-rule-no-dead-link/-/textlint-rule-no-dead-link-6.2.3.tgz", { "dependencies": { "minimatch": "^10.0.3", "p-memoize": "^8.0.0", "p-queue": "^8.1.0", "textlint-rule-helper": "^2.3.1" }, "peerDependencies": { "textlint": ">= 12.2.0" }, "optionalPeers": ["textlint"] }, "sha512-gctG7VnpMY6OZUdo8pk6SEV/yP0xPMtI3QWg1/+G7KtpYgujM8WalTz+TAvbJGbHTTfkhbZXbuIoFeTGM+/1hg=="],
 
-    "textlint-rule-no-double-negative-ja": ["textlint-rule-no-double-negative-ja@2.0.1", "https://npm.flatt.tech/textlint-rule-no-double-negative-ja/-/textlint-rule-no-double-negative-ja-2.0.1.tgz", { "dependencies": { "kuromojin": "^3.0.0" } }, "sha512-LRofmNt+nd2mp+AHmG0ltk9AlbzKbWPE+EToYQ1zORCd8N8suE1YxNEplz9OeQ59ea9ITtudDIWoqeHaZnbDsg=="],
+    "textlint-rule-no-double-negative-ja": ["textlint-rule-no-double-negative-ja@2.0.2", "https://npm.flatt.tech/textlint-rule-no-double-negative-ja/-/textlint-rule-no-double-negative-ja-2.0.2.tgz", { "dependencies": { "kuromojin": "^3.1.0" } }, "sha512-OjqRZrs/W61wwJp6iUG5tsESy4LcZmPOkSd76GPEO3dejAJE/R0oM6mDT/0UE5X2Q6aUwDKXQvVgh4wL5AGYQw=="],
 
-    "textlint-rule-no-doubled-conjunction": ["textlint-rule-no-doubled-conjunction@3.0.1", "https://npm.flatt.tech/textlint-rule-no-doubled-conjunction/-/textlint-rule-no-doubled-conjunction-3.0.1.tgz", { "dependencies": { "kuromojin": "^3.0.0", "sentence-splitter": "^5.0.0", "textlint-rule-helper": "^2.3.1" } }, "sha512-fRJEiy0rkrmUDVdgzGiUKAgGngziUfsjL4eqY4a3YfFxXwtczOP+hyHfvLNrHOUI58Y6lNoLZpa5lNNXbzFyNg=="],
+    "textlint-rule-no-doubled-conjunction": ["textlint-rule-no-doubled-conjunction@3.0.2", "https://npm.flatt.tech/textlint-rule-no-doubled-conjunction/-/textlint-rule-no-doubled-conjunction-3.0.2.tgz", { "dependencies": { "kuromojin": "^3.1.0", "sentence-splitter": "^5.1.0", "textlint-rule-helper": "^2.6.0" } }, "sha512-2lacG0cHDal37ty+cZmOq5e/PDvosw8oYCaOgVg7rIfF3KJSTph4Sq0wClXoi0/ftZvlmycpgqgnQ0URVjtS9A=="],
 
-    "textlint-rule-no-doubled-conjunctive-particle-ga": ["textlint-rule-no-doubled-conjunctive-particle-ga@3.0.0", "https://npm.flatt.tech/textlint-rule-no-doubled-conjunctive-particle-ga/-/textlint-rule-no-doubled-conjunctive-particle-ga-3.0.0.tgz", { "dependencies": { "kuromojin": "^3.0.0", "sentence-splitter": "^5.0.0", "textlint-rule-helper": "^2.3.1", "textlint-util-to-string": "^3.3.4" } }, "sha512-4IowX2YlTlD9VifThZwpENRh918BpPNTks0i4bOL7Gn82jUiXK0EZuV8Jtksm7i+RYG1xsO0U7P9AnxmuSxeDg=="],
+    "textlint-rule-no-doubled-conjunctive-particle-ga": ["textlint-rule-no-doubled-conjunctive-particle-ga@3.0.1", "https://npm.flatt.tech/textlint-rule-no-doubled-conjunctive-particle-ga/-/textlint-rule-no-doubled-conjunctive-particle-ga-3.0.1.tgz", { "dependencies": { "kuromojin": "^3.1.0", "sentence-splitter": "^5.1.0", "textlint-rule-helper": "^2.6.0", "textlint-util-to-string": "^3.3.5" } }, "sha512-foQPltDu+V0eDiV06/DSXUEDCcQ86ACI9/2HC2Wmemh63TnTaOJ1XdXxoIw1rV9/U4I50hjg4oujucE/EYGF/g=="],
 
-    "textlint-rule-no-doubled-joshi": ["textlint-rule-no-doubled-joshi@5.1.1", "https://npm.flatt.tech/textlint-rule-no-doubled-joshi/-/textlint-rule-no-doubled-joshi-5.1.1.tgz", { "dependencies": { "kuromojin": "^3.0.0", "sentence-splitter": "^5.0.0", "textlint-rule-helper": "^2.3.1", "textlint-util-to-string": "^3.3.4" } }, "sha512-bxiuqZiHE9ZZGHDX+O6J4vzhre7ghb7NBkPi/5TAWVvnQLULgY3COx/KXJgFItPmSrpYF8/AT/uTHC4QOg59qw=="],
+    "textlint-rule-no-doubled-joshi": ["textlint-rule-no-doubled-joshi@5.1.2", "https://npm.flatt.tech/textlint-rule-no-doubled-joshi/-/textlint-rule-no-doubled-joshi-5.1.2.tgz", { "dependencies": { "kuromojin": "^3.1.0", "sentence-splitter": "^5.1.0", "textlint-rule-helper": "^2.6.0", "textlint-util-to-string": "^3.3.4" } }, "sha512-6/02QbRjHTpgKivQZpcyFAjMWj3nOEKYagtQb1OekI5q6Wt9sjnO0ACCmrruOVEAumsOEjpgedyJNxKdVuScgg=="],
 
-    "textlint-rule-no-dropping-the-ra": ["textlint-rule-no-dropping-the-ra@3.0.0", "https://npm.flatt.tech/textlint-rule-no-dropping-the-ra/-/textlint-rule-no-dropping-the-ra-3.0.0.tgz", { "dependencies": { "kuromojin": "^3.0.0", "textlint-rule-helper": "^2.1.1" } }, "sha512-KbSIlcxj1kLs4sGSMSLGA8OmgRoaPAWtodJaGEyEUiy7uiZM/VPqYALpuD8vf16N1OR5SM/bXXeZFME65r8ZgQ=="],
+    "textlint-rule-no-dropping-the-ra": ["textlint-rule-no-dropping-the-ra@3.0.1", "https://npm.flatt.tech/textlint-rule-no-dropping-the-ra/-/textlint-rule-no-dropping-the-ra-3.0.1.tgz", { "dependencies": { "kuromojin": "^3.1.0", "textlint-rule-helper": "^2.6.0" } }, "sha512-JUo/LTlsYD7YSFInebj3LJpVSorbH0iN7JxC1zsEW/mCy792mtTbGl8EohrySyzoVMw0rw0CJw8+1i+KJV64TQ=="],
 
     "textlint-rule-no-exclamation-question-mark": ["textlint-rule-no-exclamation-question-mark@1.1.0", "https://npm.flatt.tech/textlint-rule-no-exclamation-question-mark/-/textlint-rule-no-exclamation-question-mark-1.1.0.tgz", { "dependencies": { "@textlint/regexp-string-matcher": "^1.1.0", "match-index": "^1.0.3", "textlint-rule-helper": "^2.1.1" } }, "sha512-FcBH3uH2qp5VG7I9LKwolUCcPigONcsdam1JhAFPcu10YZNYX0r1l2y9Hzg+E4+1fXLgtGyiObWwfsfelTx8Bw=="],
 
@@ -1312,15 +1310,15 @@
 
     "textlint-rule-no-nfd": ["textlint-rule-no-nfd@2.0.2", "https://npm.flatt.tech/textlint-rule-no-nfd/-/textlint-rule-no-nfd-2.0.2.tgz", { "dependencies": { "match-index": "^1.0.3", "textlint-rule-helper": "^2.3.0" } }, "sha512-lIUvcQ+wqtConpPQU2YwEJl2dRcRyyrxPYZ3V76UwnkVg++XPLIrE5mLDgyNE/UIQ34e/KitJfMLqKWvnkFbNQ=="],
 
-    "textlint-rule-no-zero-width-spaces": ["textlint-rule-no-zero-width-spaces@1.0.1", "https://npm.flatt.tech/textlint-rule-no-zero-width-spaces/-/textlint-rule-no-zero-width-spaces-1.0.1.tgz", {}, "sha512-AkxpzBILGB4YsXddzHx2xqpXmqMv5Yd+PQm4anUV+ADSJuwLP1Jd6yHf/LOtu9j3ps8K3XM9vQrXRK73z0bU3A=="],
+    "textlint-rule-no-zero-width-spaces": ["textlint-rule-no-zero-width-spaces@1.0.2", "https://npm.flatt.tech/textlint-rule-no-zero-width-spaces/-/textlint-rule-no-zero-width-spaces-1.0.2.tgz", {}, "sha512-COHfv3SP9DfsjdNrbHQxqzalB5viq5C7KwovGJ7c7kUFw2FMCOh2ajxn37Sgr45X239ebax4sEi2AC5vFR2uhw=="],
 
     "textlint-rule-prefer-tari-tari": ["textlint-rule-prefer-tari-tari@1.0.3", "https://npm.flatt.tech/textlint-rule-prefer-tari-tari/-/textlint-rule-prefer-tari-tari-1.0.3.tgz", { "dependencies": { "nlcst-parse-japanese": "^1.1.2", "nlcst-pattern-match": "^1.3.3", "nlcst-to-string": "^2.0.1", "textlint-rule-helper": "^2.0.0", "textlint-util-to-string": "^2.1.1" } }, "sha512-86jSAIDX+o9zCANePo0OkRRgxJkfSoWrrJd6pF3P8X+AAYvlSYeq11HcnLfQIwodQLxkPpjJD7Y7XhmnGWSXRA=="],
 
     "textlint-rule-preset-ja-spacing": ["textlint-rule-preset-ja-spacing@3.1.0", "https://npm.flatt.tech/textlint-rule-preset-ja-spacing/-/textlint-rule-preset-ja-spacing-3.1.0.tgz", { "dependencies": { "textlint-rule-ja-nakaguro-or-halfwidth-space-between-katakana": "^3.1.0", "textlint-rule-ja-no-space-around-parentheses": "^3.1.0", "textlint-rule-ja-no-space-around-slash": "^3.1.0", "textlint-rule-ja-no-space-between-full-width": "^3.1.0", "textlint-rule-ja-space-after-exclamation": "^3.1.0", "textlint-rule-ja-space-after-question": "^3.1.0", "textlint-rule-ja-space-around-code": "^3.1.0", "textlint-rule-ja-space-around-emphasis": "^3.1.0", "textlint-rule-ja-space-around-link": "^3.1.0", "textlint-rule-ja-space-around-strong": "^3.1.0", "textlint-rule-ja-space-between-half-and-full-width": "^3.1.0" } }, "sha512-PKF9K0fWoOZgx9CY7kl3fEXPltIKHnn03Tf+B5vGXxHy3JdvyEMlwp1AQyug1lzZ2L7+wdhVB1OqQuzzae7nug=="],
 
-    "textlint-rule-preset-ja-technical-writing": ["textlint-rule-preset-ja-technical-writing@12.0.2", "https://npm.flatt.tech/textlint-rule-preset-ja-technical-writing/-/textlint-rule-preset-ja-technical-writing-12.0.2.tgz", { "dependencies": { "@textlint-rule/textlint-rule-no-invalid-control-character": "^3.0.0", "@textlint-rule/textlint-rule-no-unmatched-pair": "^2.0.4", "@textlint/module-interop": "^14.4.0", "textlint-rule-ja-no-abusage": "^3.0.0", "textlint-rule-ja-no-mixed-period": "^3.0.1", "textlint-rule-ja-no-redundant-expression": "^4.0.1", "textlint-rule-ja-no-successive-word": "^2.0.1", "textlint-rule-ja-no-weak-phrase": "^2.0.0", "textlint-rule-ja-unnatural-alphabet": "2.0.1", "textlint-rule-max-comma": "^4.0.0", "textlint-rule-max-kanji-continuous-len": "^1.1.1", "textlint-rule-max-ten": "^5.0.0", "textlint-rule-no-double-negative-ja": "^2.0.1", "textlint-rule-no-doubled-conjunction": "^3.0.0", "textlint-rule-no-doubled-conjunctive-particle-ga": "^3.0.0", "textlint-rule-no-doubled-joshi": "^5.1.0", "textlint-rule-no-dropping-the-ra": "^3.0.0", "textlint-rule-no-exclamation-question-mark": "^1.1.0", "textlint-rule-no-hankaku-kana": "^2.0.1", "textlint-rule-no-mix-dearu-desumasu": "^6.0.3", "textlint-rule-no-nfd": "^2.0.2", "textlint-rule-no-zero-width-spaces": "^1.0.1", "textlint-rule-preset-jtf-style": "^3.0.1", "textlint-rule-sentence-length": "^5.2.0" } }, "sha512-BBVY6oA5V799k5wRfP+gCpDHsp6vWjWX2UT+/KLlAFFsNdmRB8Z6qyOnqiOjfzmLGIRgoMcPI1dXj5upOqnD6Q=="],
+    "textlint-rule-preset-ja-technical-writing": ["textlint-rule-preset-ja-technical-writing@12.1.0", "https://npm.flatt.tech/textlint-rule-preset-ja-technical-writing/-/textlint-rule-preset-ja-technical-writing-12.1.0.tgz", { "dependencies": { "@textlint-rule/textlint-rule-no-invalid-control-character": "^3.0.0", "@textlint-rule/textlint-rule-no-unmatched-pair": "^2.0.4", "@textlint/module-interop": "^16.1.2", "textlint-rule-ja-no-abusage": "^3.0.1", "textlint-rule-ja-no-mixed-period": "^3.0.2", "textlint-rule-ja-no-redundant-expression": "^4.0.2", "textlint-rule-ja-no-successive-word": "^2.1.0", "textlint-rule-ja-no-weak-phrase": "^2.0.1", "textlint-rule-ja-unnatural-alphabet": "2.0.1", "textlint-rule-max-comma": "^4.0.0", "textlint-rule-max-kanji-continuous-len": "^1.1.1", "textlint-rule-max-ten": "^5.0.1", "textlint-rule-no-double-negative-ja": "^2.0.2", "textlint-rule-no-doubled-conjunction": "^3.0.2", "textlint-rule-no-doubled-conjunctive-particle-ga": "^3.0.1", "textlint-rule-no-doubled-joshi": "^5.1.2", "textlint-rule-no-dropping-the-ra": "^3.0.1", "textlint-rule-no-exclamation-question-mark": "^1.1.0", "textlint-rule-no-hankaku-kana": "^2.0.1", "textlint-rule-no-mix-dearu-desumasu": "^6.0.4", "textlint-rule-no-nfd": "^2.0.2", "textlint-rule-no-zero-width-spaces": "^1.0.2", "textlint-rule-preset-jtf-style": "^3.1.0", "textlint-rule-sentence-length": "^5.2.1" } }, "sha512-YeQZV8Iv7TEplW6HAPDBqJ10FKtZy2fphd3nhobFvOpj/HYMTccGbBMoDP4+SQEuF+L9VLRjnR7frxH5dK9BdQ=="],
 
-    "textlint-rule-preset-jtf-style": ["textlint-rule-preset-jtf-style@3.0.3", "https://npm.flatt.tech/textlint-rule-preset-jtf-style/-/textlint-rule-preset-jtf-style-3.0.3.tgz", { "dependencies": { "analyze-desumasu-dearu": "^2.1.2", "japanese-numerals-to-number": "^1.0.2", "match-index": "^1.0.3", "moji": "^0.5.1", "regexp.prototype.flags": "^1.5.3", "regx": "^1.0.4", "textlint-rule-helper": "^2.3.1", "textlint-rule-prh": "^6.0.0" } }, "sha512-NTvqjg3oMTGjSDoH6MnYu+DDWW6cEghA66Lb8N0bheTphAj99aaG10HGhwTfDbaH2P6NfPQvRP5ISxiXCT9zdg=="],
+    "textlint-rule-preset-jtf-style": ["textlint-rule-preset-jtf-style@3.1.0", "https://npm.flatt.tech/textlint-rule-preset-jtf-style/-/textlint-rule-preset-jtf-style-3.1.0.tgz", { "dependencies": { "analyze-desumasu-dearu": "^2.1.2", "japanese-numerals-to-number": "^1.0.2", "match-index": "^1.0.3", "moji": "^0.5.1", "regexp.prototype.flags": "^1.5.3", "textlint-rule-helper": "^2.3.1" } }, "sha512-HyVbZb3fH6PzWTkUAfUS0SRfqE1n+8iiunDkHj8IE3+ji7TxajepS37aQ+UKnSGglsbQhjJMHz4HuJAMVQ/3bA=="],
 
     "textlint-rule-prh": ["textlint-rule-prh@5.3.0", "https://npm.flatt.tech/textlint-rule-prh/-/textlint-rule-prh-5.3.0.tgz", { "dependencies": { "@babel/parser": "^7.7.5", "prh": "^5.4.4", "textlint-rule-helper": "^2.1.1", "untildify": "^3.0.3" } }, "sha512-gdod+lL1SWUDyXs1ICEwvQawaSshT3mvPGufBIjF2R5WFPdKQDMsiuzsjkLm+aF+9d97dA6pFsiyC8gSW7mSgg=="],
 
@@ -1456,7 +1454,7 @@
 
     "yargs-parser": ["yargs-parser@21.1.1", "https://npm.flatt.tech/yargs-parser/-/yargs-parser-21.1.1.tgz", {}, "sha512-tVpsJW7DdjecAiFpbIB1e3qxIQsE6NoPc5/eTdrbbIC4h0LVsWhnoa3g+m2HclBIujHzsxZ4VJVA+GUuc2/LBw=="],
 
-    "zlibjs": ["zlibjs@0.3.1", "https://npm.flatt.tech/zlibjs/-/zlibjs-0.3.1.tgz", {}, "sha512-+J9RrgTKOmlxFSDHo0pI1xM6BLVUv+o0ZT9ANtCxGkjIVCCUdx9alUF8Gm+dGLKbkkkidWIHFDZHDMpfITt4+w=="],
+    "zlibjs": ["zlibjs@0.2.0", "https://npm.flatt.tech/zlibjs/-/zlibjs-0.2.0.tgz", {}, "sha512-UA5w5YE92YlkBgr2qk4G3rNrOskQqHy0b/vhlU1U+MKeEHAASJ787MiXBUUsEuHO5t0pwKZ7VOAEJMJhLXcJsg=="],
 
     "zod": ["zod@4.6.7", "https://npm.flatt.tech/zod/-/zod-4.6.7.tgz", {}, "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg=="],
 
@@ -1484,27 +1482,29 @@
 
     "@octokit/rest/@octokit/plugin-rest-endpoint-methods": ["@octokit/plugin-rest-endpoint-methods@17.0.0", "https://npm.flatt.tech/@octokit/plugin-rest-endpoint-methods/-/plugin-rest-endpoint-methods-17.0.0.tgz", { "dependencies": { "@octokit/types": "^16.0.0" }, "peerDependencies": { "@octokit/core": ">=6" } }, "sha512-B5yCyIlOJFPqUUeiD0cnBJwWJO8lkJs5d8+ze9QDP6SvfiXSz1BF+91+0MeI1d2yxgOhU/O+CvtiZ9jSkHhFAw=="],
 
-    "@textlint/config-loader/@textlint/kernel": ["@textlint/kernel@16.1.2", "https://npm.flatt.tech/@textlint/kernel/-/kernel-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2", "@textlint/ast-tester": "16.1.2", "@textlint/ast-traverse": "16.1.2", "@textlint/feature-flag": "16.1.2", "@textlint/source-code-fixer": "16.1.2", "@textlint/types": "16.1.2", "@textlint/utils": "16.1.2", "debug": "^4.4.3", "fast-equals": "^4.0.3" } }, "sha512-cC0j2V8H6DVrz1Mj2MdyeK9WRBtqoh/fSj+on2lMwdlTAjdOVa0KONRFTvfUDjJTp8aDPk9C1qMiS+mxNo+/8g=="],
+    "@textlint/config-loader/@textlint/kernel": ["@textlint/kernel@16.1.3", "https://npm.flatt.tech/@textlint/kernel/-/kernel-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3", "@textlint/ast-tester": "16.1.3", "@textlint/ast-traverse": "16.1.3", "@textlint/feature-flag": "16.1.3", "@textlint/source-code-fixer": "16.1.3", "@textlint/types": "16.1.3", "@textlint/utils": "16.1.3", "debug": "^4.4.3", "fast-equals": "^4.0.3" } }, "sha512-x4GpE8EIyuSqeKpYIYUmdu8uWJ8qkivGYW0WxXLMPEFLOJT/adDvitagAtJenpunTtNTLLQds8LgDfHUG/AjRg=="],
 
-    "@textlint/config-loader/@textlint/types": ["@textlint/types@16.1.2", "https://npm.flatt.tech/@textlint/types/-/types-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2" } }, "sha512-/Qzj17FJSrL3Wtki6yruKLWmBKHo+uHNVAgII+/T0+XwbKh6mDtivxivSCp+cuyIrmuMBKYc/FTFvP1rRpJEIw=="],
+    "@textlint/config-loader/@textlint/types": ["@textlint/types@16.1.3", "https://npm.flatt.tech/@textlint/types/-/types-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3" } }, "sha512-SM+QmDYIHQHpdu4e9z/vt8jMG4QXq5Q7s2Rv51nviLFWDoT+NbikqoxlyjcKmmCxNgO53DZ3tpBOVS+KPso3Ig=="],
 
-    "@textlint/fixer-formatter/@textlint/types": ["@textlint/types@16.1.2", "https://npm.flatt.tech/@textlint/types/-/types-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2" } }, "sha512-/Qzj17FJSrL3Wtki6yruKLWmBKHo+uHNVAgII+/T0+XwbKh6mDtivxivSCp+cuyIrmuMBKYc/FTFvP1rRpJEIw=="],
+    "@textlint/fixer-formatter/@textlint/types": ["@textlint/types@16.1.3", "https://npm.flatt.tech/@textlint/types/-/types-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3" } }, "sha512-SM+QmDYIHQHpdu4e9z/vt8jMG4QXq5Q7s2Rv51nviLFWDoT+NbikqoxlyjcKmmCxNgO53DZ3tpBOVS+KPso3Ig=="],
 
     "@textlint/kernel/@textlint/feature-flag": ["@textlint/feature-flag@3.3.5", "https://npm.flatt.tech/@textlint/feature-flag/-/feature-flag-3.3.5.tgz", { "dependencies": { "map-like": "^2.0.0" } }, "sha512-S4JhbDQGu1Sutnvqs96nwxqwaErHrL49/QQDR8i/YNsINlurfKJbmktotb+w+qzeSibDibKzB8feOMVBXmO9Ww=="],
 
     "@textlint/kernel/@textlint/utils": ["@textlint/utils@1.2.5", "https://npm.flatt.tech/@textlint/utils/-/utils-1.2.5.tgz", {}, "sha512-2vgz4x3tKK+R9N0OlOovJClRCHubxZi86ki218cvRVpoU9pPrHwkwZud+rjItDl2xFBj7Gujww7c0W1wyytWVQ=="],
 
-    "@textlint/linter-formatter/@textlint/types": ["@textlint/types@16.1.2", "https://npm.flatt.tech/@textlint/types/-/types-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2" } }, "sha512-/Qzj17FJSrL3Wtki6yruKLWmBKHo+uHNVAgII+/T0+XwbKh6mDtivxivSCp+cuyIrmuMBKYc/FTFvP1rRpJEIw=="],
+    "@textlint/linter-formatter/@textlint/types": ["@textlint/types@16.1.3", "https://npm.flatt.tech/@textlint/types/-/types-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3" } }, "sha512-SM+QmDYIHQHpdu4e9z/vt8jMG4QXq5Q7s2Rv51nviLFWDoT+NbikqoxlyjcKmmCxNgO53DZ3tpBOVS+KPso3Ig=="],
 
     "@textlint/linter-formatter/js-yaml": ["js-yaml@5.5.0", "https://npm.flatt.tech/js-yaml/-/js-yaml-5.5.0.tgz", { "dependencies": { "argparse": "^3.0.3" }, "bin": { "js-yaml": "bin/js-yaml.mjs" } }, "sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg=="],
 
-    "@textlint/markdown-to-ast/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.2", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.2.tgz", {}, "sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw=="],
+    "@textlint/markdown-to-ast/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.3", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.3.tgz", {}, "sha512-qtQgSsxHht8QO4FS5uCvSG7fSrraZ37ZMKYS2KsIibjiqqTMMpvxwC3HnD8aKn9Rz/CdQFRTWKxEd/qT2rrq5w=="],
 
-    "@textlint/text-to-ast/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.2", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.2.tgz", {}, "sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw=="],
+    "@textlint/text-to-ast/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.3", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.3.tgz", {}, "sha512-qtQgSsxHht8QO4FS5uCvSG7fSrraZ37ZMKYS2KsIibjiqqTMMpvxwC3HnD8aKn9Rz/CdQFRTWKxEd/qT2rrq5w=="],
 
-    "@textlint/textlint-plugin-markdown/@textlint/types": ["@textlint/types@16.1.2", "https://npm.flatt.tech/@textlint/types/-/types-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2" } }, "sha512-/Qzj17FJSrL3Wtki6yruKLWmBKHo+uHNVAgII+/T0+XwbKh6mDtivxivSCp+cuyIrmuMBKYc/FTFvP1rRpJEIw=="],
+    "@textlint/textlint-plugin-markdown/@textlint/types": ["@textlint/types@16.1.3", "https://npm.flatt.tech/@textlint/types/-/types-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3" } }, "sha512-SM+QmDYIHQHpdu4e9z/vt8jMG4QXq5Q7s2Rv51nviLFWDoT+NbikqoxlyjcKmmCxNgO53DZ3tpBOVS+KPso3Ig=="],
 
-    "@textlint/textlint-plugin-text/@textlint/types": ["@textlint/types@16.1.2", "https://npm.flatt.tech/@textlint/types/-/types-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2" } }, "sha512-/Qzj17FJSrL3Wtki6yruKLWmBKHo+uHNVAgII+/T0+XwbKh6mDtivxivSCp+cuyIrmuMBKYc/FTFvP1rRpJEIw=="],
+    "@textlint/textlint-plugin-text/@textlint/types": ["@textlint/types@16.1.3", "https://npm.flatt.tech/@textlint/types/-/types-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3" } }, "sha512-SM+QmDYIHQHpdu4e9z/vt8jMG4QXq5Q7s2Rv51nviLFWDoT+NbikqoxlyjcKmmCxNgO53DZ3tpBOVS+KPso3Ig=="],
+
+    "analyze-desumasu-dearu/kuromojin": ["kuromojin@3.0.1", "https://npm.flatt.tech/kuromojin/-/kuromojin-3.0.1.tgz", { "dependencies": { "@kvs/env": "^2.1.3", "kuromoji": "0.1.2", "lru_map": "^0.4.1" } }, "sha512-E4rLmbTid8ZGH8Fw421UXvfgCe0IXGFKhUw/IosBVW6ootxVGKGbtb0UPQAvPswgsXX/8UuPiE+amz1NN11Uzg=="],
 
     "body-parser/content-type": ["content-type@2.1.0", "https://npm.flatt.tech/content-type/-/content-type-2.1.0.tgz", {}, "sha512-mj7UPXE0jaqaOsukNZRUEfEi2AcL7C/vwmwcHV0O97eO1E1pxBZuyjlZrx5seTaNBg1U6+o35wpa35Qfcc+7ag=="],
 
@@ -1527,8 +1527,6 @@
     "htmlparser2/domhandler": ["domhandler@5.0.3", "https://npm.flatt.tech/domhandler/-/domhandler-5.0.3.tgz", { "dependencies": { "domelementtype": "^2.3.0" } }, "sha512-cgwlv/1iFQiFnU96XXgROh8xTeetsnJiDsTc7TYCLFd9+/WNkIqPTxiM/8pSd8VIrhXGTf1Ny1q1hquVqDJB5w=="],
 
     "htmlparser2/domutils": ["domutils@3.2.2", "https://npm.flatt.tech/domutils/-/domutils-3.2.2.tgz", { "dependencies": { "dom-serializer": "^2.0.0", "domelementtype": "^2.3.0", "domhandler": "^5.0.3" } }, "sha512-6kZKyUajlDuqlHKVX1w7gyslj9MPIXzIFiz/rGu35uC1wMi+kMhQwGhl4lt9unC9Vb9INnY9Z3/ZA3+FhASLaw=="],
-
-    "kuromojin/@kvs/env": ["@kvs/env@2.2.2", "https://npm.flatt.tech/@kvs/env/-/env-2.2.2.tgz", { "dependencies": { "@kvs/indexeddb": "^2.2.2", "@kvs/node-localstorage": "^2.2.2", "@kvs/storage": "^2.2.2", "@kvs/types": "^2.2.2" } }, "sha512-tvy6eb1IHiQWqgSBjOxJp+gQ8wI/1bT5pWKU0VJL9d8SwAflOpN9777wQ3RY3jUtEUpcQOUtxrxcrMs9VYiNBw=="],
 
     "mdast-util-find-and-replace/escape-string-regexp": ["escape-string-regexp@4.0.0", "https://npm.flatt.tech/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz", {}, "sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA=="],
 
@@ -1560,9 +1558,9 @@
 
     "string-width/emoji-regex": ["emoji-regex@8.0.0", "https://npm.flatt.tech/emoji-regex/-/emoji-regex-8.0.0.tgz", {}, "sha512-MSjYzcWNOA0ewAHpz0MxpYFvwg6yjy1NG3xteoqz644VCo/RPgnr1/GGt+ic3iJTzQ8Eu3TdM14SawnVUmGE6A=="],
 
-    "textlint/@textlint/kernel": ["@textlint/kernel@16.1.2", "https://npm.flatt.tech/@textlint/kernel/-/kernel-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2", "@textlint/ast-tester": "16.1.2", "@textlint/ast-traverse": "16.1.2", "@textlint/feature-flag": "16.1.2", "@textlint/source-code-fixer": "16.1.2", "@textlint/types": "16.1.2", "@textlint/utils": "16.1.2", "debug": "^4.4.3", "fast-equals": "^4.0.3" } }, "sha512-cC0j2V8H6DVrz1Mj2MdyeK9WRBtqoh/fSj+on2lMwdlTAjdOVa0KONRFTvfUDjJTp8aDPk9C1qMiS+mxNo+/8g=="],
+    "textlint/@textlint/kernel": ["@textlint/kernel@16.1.3", "https://npm.flatt.tech/@textlint/kernel/-/kernel-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3", "@textlint/ast-tester": "16.1.3", "@textlint/ast-traverse": "16.1.3", "@textlint/feature-flag": "16.1.3", "@textlint/source-code-fixer": "16.1.3", "@textlint/types": "16.1.3", "@textlint/utils": "16.1.3", "debug": "^4.4.3", "fast-equals": "^4.0.3" } }, "sha512-x4GpE8EIyuSqeKpYIYUmdu8uWJ8qkivGYW0WxXLMPEFLOJT/adDvitagAtJenpunTtNTLLQds8LgDfHUG/AjRg=="],
 
-    "textlint/@textlint/types": ["@textlint/types@16.1.2", "https://npm.flatt.tech/@textlint/types/-/types-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2" } }, "sha512-/Qzj17FJSrL3Wtki6yruKLWmBKHo+uHNVAgII+/T0+XwbKh6mDtivxivSCp+cuyIrmuMBKYc/FTFvP1rRpJEIw=="],
+    "textlint/@textlint/types": ["@textlint/types@16.1.3", "https://npm.flatt.tech/@textlint/types/-/types-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3" } }, "sha512-SM+QmDYIHQHpdu4e9z/vt8jMG4QXq5Q7s2Rv51nviLFWDoT+NbikqoxlyjcKmmCxNgO53DZ3tpBOVS+KPso3Ig=="],
 
     "textlint-rule-helper/@textlint/ast-node-types": ["@textlint/ast-node-types@15.8.0", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-15.8.0.tgz", {}, "sha512-5CiH9COYmovWmExQgs7763DzX6Gy9zjkjJ7JxCC95wyTcjwQn/8poNF6fv3qzRlmx8CRRde8DHr9FcgAAiPzgw=="],
 
@@ -1582,27 +1580,39 @@
 
     "textlint-rule-ja-no-redundant-expression/@textlint/regexp-string-matcher": ["@textlint/regexp-string-matcher@1.1.1", "https://npm.flatt.tech/@textlint/regexp-string-matcher/-/regexp-string-matcher-1.1.1.tgz", { "dependencies": { "escape-string-regexp": "^2.0.0", "execall": "^2.0.0", "lodash.sortby": "^4.7.0", "lodash.uniq": "^4.5.0", "lodash.uniqwith": "^4.5.0", "to-regex": "^3.0.2" } }, "sha512-rrNUCKGKYBrZALotSF8D5A8xD05VHX6kxv0BP805Ig2M73Ha6LK+de31+ZocGm4CO+sikVFYyMCPPJhp7bCXcw=="],
 
+    "textlint-rule-ja-no-redundant-expression/textlint-rule-helper": ["textlint-rule-helper@2.6.0", "https://npm.flatt.tech/textlint-rule-helper/-/textlint-rule-helper-2.6.0.tgz", { "dependencies": { "@textlint/ast-node-types": "^15.2.1", "structured-source": "^4.0.0" } }, "sha512-xmMYSJKI/LVKyEcda275/PyqR3NbHQwWGO+DOQuE7fOhZenaonV9ocptW7/Qj4vwI52YRyOYzTdqPi3oG5vOXA=="],
+
     "textlint-rule-ja-no-redundant-expression/textlint-util-to-string": ["textlint-util-to-string@3.3.4", "https://npm.flatt.tech/textlint-util-to-string/-/textlint-util-to-string-3.3.4.tgz", { "dependencies": { "@textlint/ast-node-types": "^13.4.1", "rehype-parse": "^6.0.1", "structured-source": "^4.0.0", "unified": "^8.4.0" } }, "sha512-XF4Qfw0ES+czKy03BwuvBUoXC8NAg920VuRxW0pd72fW76zMeMbPI/bRN5PHq3SbCdOm7U69/Pk+DX34xqIYqA=="],
 
     "textlint-rule-ja-no-successive-word/@textlint/regexp-string-matcher": ["@textlint/regexp-string-matcher@1.1.1", "https://npm.flatt.tech/@textlint/regexp-string-matcher/-/regexp-string-matcher-1.1.1.tgz", { "dependencies": { "escape-string-regexp": "^2.0.0", "execall": "^2.0.0", "lodash.sortby": "^4.7.0", "lodash.uniq": "^4.5.0", "lodash.uniqwith": "^4.5.0", "to-regex": "^3.0.2" } }, "sha512-rrNUCKGKYBrZALotSF8D5A8xD05VHX6kxv0BP805Ig2M73Ha6LK+de31+ZocGm4CO+sikVFYyMCPPJhp7bCXcw=="],
+
+    "textlint-rule-ja-no-successive-word/kuromojin": ["kuromojin@3.0.1", "https://npm.flatt.tech/kuromojin/-/kuromojin-3.0.1.tgz", { "dependencies": { "@kvs/env": "^2.1.3", "kuromoji": "0.1.2", "lru_map": "^0.4.1" } }, "sha512-E4rLmbTid8ZGH8Fw421UXvfgCe0IXGFKhUw/IosBVW6ootxVGKGbtb0UPQAvPswgsXX/8UuPiE+amz1NN11Uzg=="],
 
     "textlint-rule-ja-unnatural-alphabet/@textlint/regexp-string-matcher": ["@textlint/regexp-string-matcher@1.1.1", "https://npm.flatt.tech/@textlint/regexp-string-matcher/-/regexp-string-matcher-1.1.1.tgz", { "dependencies": { "escape-string-regexp": "^2.0.0", "execall": "^2.0.0", "lodash.sortby": "^4.7.0", "lodash.uniq": "^4.5.0", "lodash.uniqwith": "^4.5.0", "to-regex": "^3.0.2" } }, "sha512-rrNUCKGKYBrZALotSF8D5A8xD05VHX6kxv0BP805Ig2M73Ha6LK+de31+ZocGm4CO+sikVFYyMCPPJhp7bCXcw=="],
 
     "textlint-rule-max-comma/textlint-util-to-string": ["textlint-util-to-string@3.3.4", "https://npm.flatt.tech/textlint-util-to-string/-/textlint-util-to-string-3.3.4.tgz", { "dependencies": { "@textlint/ast-node-types": "^13.4.1", "rehype-parse": "^6.0.1", "structured-source": "^4.0.0", "unified": "^8.4.0" } }, "sha512-XF4Qfw0ES+czKy03BwuvBUoXC8NAg920VuRxW0pd72fW76zMeMbPI/bRN5PHq3SbCdOm7U69/Pk+DX34xqIYqA=="],
 
-    "textlint-rule-max-ten/textlint-util-to-string": ["textlint-util-to-string@3.3.4", "https://npm.flatt.tech/textlint-util-to-string/-/textlint-util-to-string-3.3.4.tgz", { "dependencies": { "@textlint/ast-node-types": "^13.4.1", "rehype-parse": "^6.0.1", "structured-source": "^4.0.0", "unified": "^8.4.0" } }, "sha512-XF4Qfw0ES+czKy03BwuvBUoXC8NAg920VuRxW0pd72fW76zMeMbPI/bRN5PHq3SbCdOm7U69/Pk+DX34xqIYqA=="],
+    "textlint-rule-max-ten/textlint-rule-helper": ["textlint-rule-helper@2.6.0", "https://npm.flatt.tech/textlint-rule-helper/-/textlint-rule-helper-2.6.0.tgz", { "dependencies": { "@textlint/ast-node-types": "^15.2.1", "structured-source": "^4.0.0" } }, "sha512-xmMYSJKI/LVKyEcda275/PyqR3NbHQwWGO+DOQuE7fOhZenaonV9ocptW7/Qj4vwI52YRyOYzTdqPi3oG5vOXA=="],
 
-    "textlint-rule-no-doubled-conjunctive-particle-ga/textlint-util-to-string": ["textlint-util-to-string@3.3.4", "https://npm.flatt.tech/textlint-util-to-string/-/textlint-util-to-string-3.3.4.tgz", { "dependencies": { "@textlint/ast-node-types": "^13.4.1", "rehype-parse": "^6.0.1", "structured-source": "^4.0.0", "unified": "^8.4.0" } }, "sha512-XF4Qfw0ES+czKy03BwuvBUoXC8NAg920VuRxW0pd72fW76zMeMbPI/bRN5PHq3SbCdOm7U69/Pk+DX34xqIYqA=="],
+    "textlint-rule-max-ten/textlint-util-to-string": ["textlint-util-to-string@3.3.6", "https://npm.flatt.tech/textlint-util-to-string/-/textlint-util-to-string-3.3.6.tgz", { "dependencies": { "@textlint/ast-node-types": "^16.1.2", "rehype-parse": "^6.0.1", "structured-source": "^4.0.0", "unified": "^8.4.0" } }, "sha512-RAv7PRb9VEHq9m4aNFHAjHLXbPLeLQF0EZ1MtuDknAOXUTLO+N7if0uhYZjFlY86N9stPNulgp+Qw36Umb5VRw=="],
+
+    "textlint-rule-no-doubled-conjunction/textlint-rule-helper": ["textlint-rule-helper@2.6.0", "https://npm.flatt.tech/textlint-rule-helper/-/textlint-rule-helper-2.6.0.tgz", { "dependencies": { "@textlint/ast-node-types": "^15.2.1", "structured-source": "^4.0.0" } }, "sha512-xmMYSJKI/LVKyEcda275/PyqR3NbHQwWGO+DOQuE7fOhZenaonV9ocptW7/Qj4vwI52YRyOYzTdqPi3oG5vOXA=="],
+
+    "textlint-rule-no-doubled-conjunctive-particle-ga/textlint-rule-helper": ["textlint-rule-helper@2.6.0", "https://npm.flatt.tech/textlint-rule-helper/-/textlint-rule-helper-2.6.0.tgz", { "dependencies": { "@textlint/ast-node-types": "^15.2.1", "structured-source": "^4.0.0" } }, "sha512-xmMYSJKI/LVKyEcda275/PyqR3NbHQwWGO+DOQuE7fOhZenaonV9ocptW7/Qj4vwI52YRyOYzTdqPi3oG5vOXA=="],
+
+    "textlint-rule-no-doubled-conjunctive-particle-ga/textlint-util-to-string": ["textlint-util-to-string@3.3.6", "https://npm.flatt.tech/textlint-util-to-string/-/textlint-util-to-string-3.3.6.tgz", { "dependencies": { "@textlint/ast-node-types": "^16.1.2", "rehype-parse": "^6.0.1", "structured-source": "^4.0.0", "unified": "^8.4.0" } }, "sha512-RAv7PRb9VEHq9m4aNFHAjHLXbPLeLQF0EZ1MtuDknAOXUTLO+N7if0uhYZjFlY86N9stPNulgp+Qw36Umb5VRw=="],
+
+    "textlint-rule-no-doubled-joshi/textlint-rule-helper": ["textlint-rule-helper@2.6.0", "https://npm.flatt.tech/textlint-rule-helper/-/textlint-rule-helper-2.6.0.tgz", { "dependencies": { "@textlint/ast-node-types": "^15.2.1", "structured-source": "^4.0.0" } }, "sha512-xmMYSJKI/LVKyEcda275/PyqR3NbHQwWGO+DOQuE7fOhZenaonV9ocptW7/Qj4vwI52YRyOYzTdqPi3oG5vOXA=="],
 
     "textlint-rule-no-doubled-joshi/textlint-util-to-string": ["textlint-util-to-string@3.3.4", "https://npm.flatt.tech/textlint-util-to-string/-/textlint-util-to-string-3.3.4.tgz", { "dependencies": { "@textlint/ast-node-types": "^13.4.1", "rehype-parse": "^6.0.1", "structured-source": "^4.0.0", "unified": "^8.4.0" } }, "sha512-XF4Qfw0ES+czKy03BwuvBUoXC8NAg920VuRxW0pd72fW76zMeMbPI/bRN5PHq3SbCdOm7U69/Pk+DX34xqIYqA=="],
 
+    "textlint-rule-no-dropping-the-ra/textlint-rule-helper": ["textlint-rule-helper@2.6.0", "https://npm.flatt.tech/textlint-rule-helper/-/textlint-rule-helper-2.6.0.tgz", { "dependencies": { "@textlint/ast-node-types": "^15.2.1", "structured-source": "^4.0.0" } }, "sha512-xmMYSJKI/LVKyEcda275/PyqR3NbHQwWGO+DOQuE7fOhZenaonV9ocptW7/Qj4vwI52YRyOYzTdqPi3oG5vOXA=="],
+
     "textlint-rule-no-exclamation-question-mark/@textlint/regexp-string-matcher": ["@textlint/regexp-string-matcher@1.1.1", "https://npm.flatt.tech/@textlint/regexp-string-matcher/-/regexp-string-matcher-1.1.1.tgz", { "dependencies": { "escape-string-regexp": "^2.0.0", "execall": "^2.0.0", "lodash.sortby": "^4.7.0", "lodash.uniq": "^4.5.0", "lodash.uniqwith": "^4.5.0", "to-regex": "^3.0.2" } }, "sha512-rrNUCKGKYBrZALotSF8D5A8xD05VHX6kxv0BP805Ig2M73Ha6LK+de31+ZocGm4CO+sikVFYyMCPPJhp7bCXcw=="],
 
-    "textlint-rule-preset-ja-technical-writing/@textlint/module-interop": ["@textlint/module-interop@14.8.4", "https://npm.flatt.tech/@textlint/module-interop/-/module-interop-14.8.4.tgz", {}, "sha512-1LdPYLAVpa27NOt6EqvuFO99s4XLB0c19Hw9xKSG6xQ1K82nUEyuWhzTQKb3KJ5Qx7qj14JlXZLfnEuL6A16Bw=="],
+    "textlint-rule-preset-ja-technical-writing/@textlint/module-interop": ["@textlint/module-interop@16.1.2", "https://npm.flatt.tech/@textlint/module-interop/-/module-interop-16.1.2.tgz", {}, "sha512-M5wkM5g0FD0ZnjFr88mbVT+7ll3+2UtJEE6vNUBiOSUzaFURCRstrG6KICGVGdatQBePtXwgrB5GApt9hXRr8g=="],
 
     "textlint-rule-preset-jtf-style/analyze-desumasu-dearu": ["analyze-desumasu-dearu@2.1.5", "https://npm.flatt.tech/analyze-desumasu-dearu/-/analyze-desumasu-dearu-2.1.5.tgz", {}, "sha512-4YPL7IRAuaZflE10+BVhKr6k5KQl/DiLeNCIF7ISqKr0ogM2hqm9ztRNCPqL/xYDI7hfuIHR8T+U7mIDRLQNXw=="],
-
-    "textlint-rule-preset-jtf-style/textlint-rule-prh": ["textlint-rule-prh@6.1.1", "https://npm.flatt.tech/textlint-rule-prh/-/textlint-rule-prh-6.1.1.tgz", { "dependencies": { "@babel/parser": "^7.29.9", "@types/mocha": "^10.0.10", "@types/node": "^24.19.2", "prh": "^6.1.0", "textlint-rule-helper": "^2.5.0" } }, "sha512-L4AEneZNVgYK6qB7SAzKiTDURC/GHrDNL2evoIeX/l/tSCQKP7z2llxNkPxuNUBlMPBnXH/azfZ2dVgouZlH8g=="],
 
     "textlint-rule-prh/untildify": ["untildify@3.0.3", "https://npm.flatt.tech/untildify/-/untildify-3.0.3.tgz", {}, "sha512-iSk/J8efr8uPT/Z4eSUywnqyrQU7DSdMfdqK4iWEaUVVmcP5JcnpRqmVMwcwcnmI1ATFNgC5V90u09tBynNFKA=="],
 
@@ -1642,41 +1652,35 @@
 
     "@octokit/rest/@octokit/plugin-rest-endpoint-methods/@octokit/types": ["@octokit/types@16.0.0", "https://npm.flatt.tech/@octokit/types/-/types-16.0.0.tgz", { "dependencies": { "@octokit/openapi-types": "^27.0.0" } }, "sha512-sKq+9r1Mm4efXW1FCk7hFSeJo4QKreL/tTbR0rz/qx/r1Oa2VV83LTA/H/MuCOX7uCIJmQVRKBcbmWoySjAnSg=="],
 
-    "@textlint/config-loader/@textlint/kernel/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.2", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.2.tgz", {}, "sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw=="],
+    "@textlint/config-loader/@textlint/kernel/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.3", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.3.tgz", {}, "sha512-qtQgSsxHht8QO4FS5uCvSG7fSrraZ37ZMKYS2KsIibjiqqTMMpvxwC3HnD8aKn9Rz/CdQFRTWKxEd/qT2rrq5w=="],
 
-    "@textlint/config-loader/@textlint/kernel/@textlint/ast-tester": ["@textlint/ast-tester@16.1.2", "https://npm.flatt.tech/@textlint/ast-tester/-/ast-tester-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2", "debug": "^4.4.3" } }, "sha512-OC38LzhkudNs4HutG04QULq8gcMaYoq/FmGETcUchCvaLX5KtYEuF01AIYvlm9w0qCvedwHALhkKjB2UdpL7kQ=="],
+    "@textlint/config-loader/@textlint/kernel/@textlint/ast-tester": ["@textlint/ast-tester@16.1.3", "https://npm.flatt.tech/@textlint/ast-tester/-/ast-tester-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3", "debug": "^4.4.3" } }, "sha512-Jb/JfsLcDMYrqORtvW7S4BgtErhhsT26CTQl4laSa4bc0quKBx1wAcQhFOptH7V3agFpRDawJ7wJydDMPDZ/zA=="],
 
-    "@textlint/config-loader/@textlint/kernel/@textlint/ast-traverse": ["@textlint/ast-traverse@16.1.2", "https://npm.flatt.tech/@textlint/ast-traverse/-/ast-traverse-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2" } }, "sha512-zcAlll05FqZSkrnIi70JneLFDFSjUwCe3AR5zSdCp9Pv4If8g8ZF1PG2WsZQr+U1/Gre5jmsBHXJzpVOQzXvhQ=="],
+    "@textlint/config-loader/@textlint/kernel/@textlint/ast-traverse": ["@textlint/ast-traverse@16.1.3", "https://npm.flatt.tech/@textlint/ast-traverse/-/ast-traverse-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3" } }, "sha512-DEOlREgWZImvasxtvERHOMFq/K0MxO7eu+HOBH6ozDRlNVa88F0kN8CcU1Y2isTOVS4IaIBK4Tcn9E4HEjMhXw=="],
 
-    "@textlint/config-loader/@textlint/kernel/@textlint/source-code-fixer": ["@textlint/source-code-fixer@16.1.2", "https://npm.flatt.tech/@textlint/source-code-fixer/-/source-code-fixer-16.1.2.tgz", { "dependencies": { "@textlint/types": "16.1.2", "debug": "^4.4.3" } }, "sha512-TP2pOwIovamAsV/Q9VsFX46FvsQ/PvahpzkFvwSmZVvGyA6qv0HyqimIp3QD7m8E1201edovujVKlNBmK47Ybw=="],
+    "@textlint/config-loader/@textlint/kernel/@textlint/source-code-fixer": ["@textlint/source-code-fixer@16.1.3", "https://npm.flatt.tech/@textlint/source-code-fixer/-/source-code-fixer-16.1.3.tgz", { "dependencies": { "@textlint/types": "16.1.3", "debug": "^4.4.3" } }, "sha512-TVO6Tly1VoXOL06mI50fBNE3kBIPGQzIOn6EMGrmQmr0j6shBGs+ezZ0zesVtNcN8J2rTf8q1ZoqhAo/a8pMqg=="],
 
-    "@textlint/config-loader/@textlint/types/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.2", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.2.tgz", {}, "sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw=="],
+    "@textlint/config-loader/@textlint/types/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.3", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.3.tgz", {}, "sha512-qtQgSsxHht8QO4FS5uCvSG7fSrraZ37ZMKYS2KsIibjiqqTMMpvxwC3HnD8aKn9Rz/CdQFRTWKxEd/qT2rrq5w=="],
 
-    "@textlint/fixer-formatter/@textlint/types/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.2", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.2.tgz", {}, "sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw=="],
+    "@textlint/fixer-formatter/@textlint/types/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.3", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.3.tgz", {}, "sha512-qtQgSsxHht8QO4FS5uCvSG7fSrraZ37ZMKYS2KsIibjiqqTMMpvxwC3HnD8aKn9Rz/CdQFRTWKxEd/qT2rrq5w=="],
 
-    "@textlint/linter-formatter/@textlint/types/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.2", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.2.tgz", {}, "sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw=="],
+    "@textlint/linter-formatter/@textlint/types/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.3", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.3.tgz", {}, "sha512-qtQgSsxHht8QO4FS5uCvSG7fSrraZ37ZMKYS2KsIibjiqqTMMpvxwC3HnD8aKn9Rz/CdQFRTWKxEd/qT2rrq5w=="],
 
     "@textlint/linter-formatter/js-yaml/argparse": ["argparse@3.0.4", "https://npm.flatt.tech/argparse/-/argparse-3.0.4.tgz", {}, "sha512-fwWK3Zq22l4XJJjx5mcBHGikIk+hJqO+32dPm0Jur7+rtG5x1scOjSfdT9ZKeWHPpsya/l0HHK4tDImBkTrtvA=="],
 
-    "@textlint/textlint-plugin-markdown/@textlint/types/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.2", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.2.tgz", {}, "sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw=="],
+    "@textlint/textlint-plugin-markdown/@textlint/types/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.3", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.3.tgz", {}, "sha512-qtQgSsxHht8QO4FS5uCvSG7fSrraZ37ZMKYS2KsIibjiqqTMMpvxwC3HnD8aKn9Rz/CdQFRTWKxEd/qT2rrq5w=="],
 
-    "@textlint/textlint-plugin-text/@textlint/types/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.2", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.2.tgz", {}, "sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw=="],
+    "@textlint/textlint-plugin-text/@textlint/types/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.3", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.3.tgz", {}, "sha512-qtQgSsxHht8QO4FS5uCvSG7fSrraZ37ZMKYS2KsIibjiqqTMMpvxwC3HnD8aKn9Rz/CdQFRTWKxEd/qT2rrq5w=="],
+
+    "analyze-desumasu-dearu/kuromojin/@kvs/env": ["@kvs/env@2.2.2", "https://npm.flatt.tech/@kvs/env/-/env-2.2.2.tgz", { "dependencies": { "@kvs/indexeddb": "^2.2.2", "@kvs/node-localstorage": "^2.2.2", "@kvs/storage": "^2.2.2", "@kvs/types": "^2.2.2" } }, "sha512-tvy6eb1IHiQWqgSBjOxJp+gQ8wI/1bT5pWKU0VJL9d8SwAflOpN9777wQ3RY3jUtEUpcQOUtxrxcrMs9VYiNBw=="],
+
+    "analyze-desumasu-dearu/kuromojin/kuromoji": ["kuromoji@0.1.2", "https://npm.flatt.tech/kuromoji/-/kuromoji-0.1.2.tgz", { "dependencies": { "async": "^2.0.1", "doublearray": "0.0.2", "zlibjs": "^0.3.1" } }, "sha512-V0dUf+C2LpcPEXhoHLMAop/bOht16Dyr+mDiIE39yX3vqau7p80De/koFqpiTcL1zzdZlc3xuHZ8u5gjYRfFaQ=="],
 
     "globby/glob/minimatch": ["minimatch@3.1.5", "https://npm.flatt.tech/minimatch/-/minimatch-3.1.5.tgz", { "dependencies": { "brace-expansion": "^1.1.7" } }, "sha512-VgjWUsnnT6n+NUk6eZq77zeFdpW2LWDzP6zFGrCbHXiYNul5Dzqk2HHQ5uFH2DNW5Xbp8+jVzaeNt94ssEEl4w=="],
 
     "htmlparser2/domutils/dom-serializer": ["dom-serializer@2.0.0", "https://npm.flatt.tech/dom-serializer/-/dom-serializer-2.0.0.tgz", { "dependencies": { "domelementtype": "^2.3.0", "domhandler": "^5.0.2", "entities": "^4.2.0" } }, "sha512-wIkAryiqt/nV5EQKqQpo3SToSOV9J0DnbJqwK7Wv/Trc92zIAYZ4FlMu+JPFW1DfGFt81ZTCGgDEabffXeLyJg=="],
 
-    "kuromojin/@kvs/env/@kvs/indexeddb": ["@kvs/indexeddb@2.2.2", "https://npm.flatt.tech/@kvs/indexeddb/-/indexeddb-2.2.2.tgz", { "dependencies": { "@kvs/storage": "^2.2.2", "@kvs/types": "^2.2.2" } }, "sha512-h9Fom6YvbRzMHhBLZKdNNJ/bgla0aBbmVBzUBLUoeEwT3C16Yx5eGA+spUQ69ZoRbsArZufX84qX/wRbyvjtrg=="],
-
-    "kuromojin/@kvs/env/@kvs/node-localstorage": ["@kvs/node-localstorage@2.2.2", "https://npm.flatt.tech/@kvs/node-localstorage/-/node-localstorage-2.2.2.tgz", { "dependencies": { "@kvs/storage": "^2.2.2", "@kvs/types": "^2.2.2", "app-root-path": "^3.1.0", "node-localstorage": "^2.1.6" } }, "sha512-e6r2CBWAQznaLEAmYSNNPGXUkSRP+yffSZNJYfgR4II8vjDFtGj1gByo2yk7pQsRiiId6IZ5dwDl1Tib3bNaqw=="],
-
-    "kuromojin/@kvs/env/@kvs/storage": ["@kvs/storage@2.2.2", "https://npm.flatt.tech/@kvs/storage/-/storage-2.2.2.tgz", { "dependencies": { "@kvs/types": "^2.2.2" } }, "sha512-jThnhLTcT0w1SHzhr/PFTzzkKl+V3J6X07NyARceT02mIu5+tBWwtUhS68UNOaD7CTQ07rMFgb5UHoolies94g=="],
-
-    "kuromojin/@kvs/env/@kvs/types": ["@kvs/types@2.2.2", "https://npm.flatt.tech/@kvs/types/-/types-2.2.2.tgz", {}, "sha512-5lmBuah+wOdypBf0O9t6BoHrnq5hX5MlhEPTDPBNKN38ayQwVc5gYgJOBR3Dg4EF7OwL+1c7JNtWXQEJXXVXlg=="],
-
     "mlly/pkg-types/confbox": ["confbox@0.1.8", "https://npm.flatt.tech/confbox/-/confbox-0.1.8.tgz", {}, "sha512-RMtmw0iFkeR4YV+fUOSucriAQNb9g8zFR52MWCtl+cCZOFRNL6zeB395vPzFhEjjn4fMxXudmELnl/KF/WrK6w=="],
-
-    "nlcst-parse-japanese/kuromojin/kuromoji": ["kuromoji@0.1.1", "https://npm.flatt.tech/kuromoji/-/kuromoji-0.1.1.tgz", { "dependencies": { "async": "^2.0.1", "doublearray": "0.0.2", "zlibjs": "^0.2.0" } }, "sha512-B7ctEuhoYzRDbgsRn/3NQVee/Q4WRFVuCxkYtnQLl+t/5tw2f7JL0GQH/CQQ3gqlaEvBJgfnGNA6st09wmqkRA=="],
 
     "rc-config-loader/js-yaml/argparse": ["argparse@3.0.4", "https://npm.flatt.tech/argparse/-/argparse-3.0.4.tgz", {}, "sha512-fwWK3Zq22l4XJJjx5mcBHGikIk+hJqO+32dPm0Jur7+rtG5x1scOjSfdT9ZKeWHPpsya/l0HHK4tDImBkTrtvA=="],
 
@@ -1690,19 +1694,17 @@
 
     "textlint-rule-helper/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
 
-    "textlint-rule-ja-hiragana-fukushi/kuromojin/kuromoji": ["kuromoji@0.1.1", "https://npm.flatt.tech/kuromoji/-/kuromoji-0.1.1.tgz", { "dependencies": { "async": "^2.0.1", "doublearray": "0.0.2", "zlibjs": "^0.2.0" } }, "sha512-B7ctEuhoYzRDbgsRn/3NQVee/Q4WRFVuCxkYtnQLl+t/5tw2f7JL0GQH/CQQ3gqlaEvBJgfnGNA6st09wmqkRA=="],
-
     "textlint-rule-ja-hiragana-fukushi/morpheme-match-all/morpheme-match": ["morpheme-match@1.2.1", "https://npm.flatt.tech/morpheme-match/-/morpheme-match-1.2.1.tgz", {}, "sha512-SSIcFPas4Dctx5PbrfKbW5XNADlkcn38LI+fqgB9QtminQ7FXeOR3//rnAmooZ1/5zTGeFoi8H9kFBAH9y1nfQ=="],
 
-    "textlint-rule-ja-hiragana-hojodoushi/kuromojin/kuromoji": ["kuromoji@0.1.1", "https://npm.flatt.tech/kuromoji/-/kuromoji-0.1.1.tgz", { "dependencies": { "async": "^2.0.1", "doublearray": "0.0.2", "zlibjs": "^0.2.0" } }, "sha512-B7ctEuhoYzRDbgsRn/3NQVee/Q4WRFVuCxkYtnQLl+t/5tw2f7JL0GQH/CQQ3gqlaEvBJgfnGNA6st09wmqkRA=="],
-
     "textlint-rule-ja-hiragana-hojodoushi/morpheme-match-all/morpheme-match": ["morpheme-match@1.2.1", "https://npm.flatt.tech/morpheme-match/-/morpheme-match-1.2.1.tgz", {}, "sha512-SSIcFPas4Dctx5PbrfKbW5XNADlkcn38LI+fqgB9QtminQ7FXeOR3//rnAmooZ1/5zTGeFoi8H9kFBAH9y1nfQ=="],
-
-    "textlint-rule-ja-hiragana-keishikimeishi/kuromojin/kuromoji": ["kuromoji@0.1.1", "https://npm.flatt.tech/kuromoji/-/kuromoji-0.1.1.tgz", { "dependencies": { "async": "^2.0.1", "doublearray": "0.0.2", "zlibjs": "^0.2.0" } }, "sha512-B7ctEuhoYzRDbgsRn/3NQVee/Q4WRFVuCxkYtnQLl+t/5tw2f7JL0GQH/CQQ3gqlaEvBJgfnGNA6st09wmqkRA=="],
 
     "textlint-rule-ja-hiragana-keishikimeishi/morpheme-match-all/morpheme-match": ["morpheme-match@1.2.1", "https://npm.flatt.tech/morpheme-match/-/morpheme-match-1.2.1.tgz", {}, "sha512-SSIcFPas4Dctx5PbrfKbW5XNADlkcn38LI+fqgB9QtminQ7FXeOR3//rnAmooZ1/5zTGeFoi8H9kFBAH9y1nfQ=="],
 
     "textlint-rule-ja-no-redundant-expression/@textlint/regexp-string-matcher/escape-string-regexp": ["escape-string-regexp@2.0.0", "https://npm.flatt.tech/escape-string-regexp/-/escape-string-regexp-2.0.0.tgz", {}, "sha512-UpzcLCXolUWcNu5HtVMHYdXJjArjsF9C0aNnquZYY4uW/Vu0miy5YoWvbV345HauVvcAUnpRuhMMcqTcGOY2+w=="],
+
+    "textlint-rule-ja-no-redundant-expression/textlint-rule-helper/@textlint/ast-node-types": ["@textlint/ast-node-types@15.8.0", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-15.8.0.tgz", {}, "sha512-5CiH9COYmovWmExQgs7763DzX6Gy9zjkjJ7JxCC95wyTcjwQn/8poNF6fv3qzRlmx8CRRde8DHr9FcgAAiPzgw=="],
+
+    "textlint-rule-ja-no-redundant-expression/textlint-rule-helper/structured-source": ["structured-source@4.0.0", "https://npm.flatt.tech/structured-source/-/structured-source-4.0.0.tgz", { "dependencies": { "boundary": "^2.0.0" } }, "sha512-qGzRFNJDjFieQkl/sVOI2dUjHKRyL9dAJi2gCPGJLbJHBIkyOHxjuocpIEfbLioX+qSJpvbYdT49/YCdMznKxA=="],
 
     "textlint-rule-ja-no-redundant-expression/textlint-util-to-string/@textlint/ast-node-types": ["@textlint/ast-node-types@13.4.1", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-13.4.1.tgz", {}, "sha512-qrZyhCh8Ekk6nwArx3BROybm9BnX6vF7VcZbijetV/OM3yfS4rTYhoMWISmhVEP2H2re0CtWEyMl/XF+WdvVLQ=="],
 
@@ -1710,29 +1712,49 @@
 
     "textlint-rule-ja-no-successive-word/@textlint/regexp-string-matcher/escape-string-regexp": ["escape-string-regexp@2.0.0", "https://npm.flatt.tech/escape-string-regexp/-/escape-string-regexp-2.0.0.tgz", {}, "sha512-UpzcLCXolUWcNu5HtVMHYdXJjArjsF9C0aNnquZYY4uW/Vu0miy5YoWvbV345HauVvcAUnpRuhMMcqTcGOY2+w=="],
 
+    "textlint-rule-ja-no-successive-word/kuromojin/@kvs/env": ["@kvs/env@2.2.2", "https://npm.flatt.tech/@kvs/env/-/env-2.2.2.tgz", { "dependencies": { "@kvs/indexeddb": "^2.2.2", "@kvs/node-localstorage": "^2.2.2", "@kvs/storage": "^2.2.2", "@kvs/types": "^2.2.2" } }, "sha512-tvy6eb1IHiQWqgSBjOxJp+gQ8wI/1bT5pWKU0VJL9d8SwAflOpN9777wQ3RY3jUtEUpcQOUtxrxcrMs9VYiNBw=="],
+
+    "textlint-rule-ja-no-successive-word/kuromojin/kuromoji": ["kuromoji@0.1.2", "https://npm.flatt.tech/kuromoji/-/kuromoji-0.1.2.tgz", { "dependencies": { "async": "^2.0.1", "doublearray": "0.0.2", "zlibjs": "^0.3.1" } }, "sha512-V0dUf+C2LpcPEXhoHLMAop/bOht16Dyr+mDiIE39yX3vqau7p80De/koFqpiTcL1zzdZlc3xuHZ8u5gjYRfFaQ=="],
+
     "textlint-rule-ja-unnatural-alphabet/@textlint/regexp-string-matcher/escape-string-regexp": ["escape-string-regexp@2.0.0", "https://npm.flatt.tech/escape-string-regexp/-/escape-string-regexp-2.0.0.tgz", {}, "sha512-UpzcLCXolUWcNu5HtVMHYdXJjArjsF9C0aNnquZYY4uW/Vu0miy5YoWvbV345HauVvcAUnpRuhMMcqTcGOY2+w=="],
 
     "textlint-rule-max-comma/textlint-util-to-string/@textlint/ast-node-types": ["@textlint/ast-node-types@13.4.1", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-13.4.1.tgz", {}, "sha512-qrZyhCh8Ekk6nwArx3BROybm9BnX6vF7VcZbijetV/OM3yfS4rTYhoMWISmhVEP2H2re0CtWEyMl/XF+WdvVLQ=="],
 
     "textlint-rule-max-comma/textlint-util-to-string/structured-source": ["structured-source@4.0.0", "https://npm.flatt.tech/structured-source/-/structured-source-4.0.0.tgz", { "dependencies": { "boundary": "^2.0.0" } }, "sha512-qGzRFNJDjFieQkl/sVOI2dUjHKRyL9dAJi2gCPGJLbJHBIkyOHxjuocpIEfbLioX+qSJpvbYdT49/YCdMznKxA=="],
 
-    "textlint-rule-max-ten/textlint-util-to-string/@textlint/ast-node-types": ["@textlint/ast-node-types@13.4.1", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-13.4.1.tgz", {}, "sha512-qrZyhCh8Ekk6nwArx3BROybm9BnX6vF7VcZbijetV/OM3yfS4rTYhoMWISmhVEP2H2re0CtWEyMl/XF+WdvVLQ=="],
+    "textlint-rule-max-ten/textlint-rule-helper/@textlint/ast-node-types": ["@textlint/ast-node-types@15.8.0", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-15.8.0.tgz", {}, "sha512-5CiH9COYmovWmExQgs7763DzX6Gy9zjkjJ7JxCC95wyTcjwQn/8poNF6fv3qzRlmx8CRRde8DHr9FcgAAiPzgw=="],
+
+    "textlint-rule-max-ten/textlint-rule-helper/structured-source": ["structured-source@4.0.0", "https://npm.flatt.tech/structured-source/-/structured-source-4.0.0.tgz", { "dependencies": { "boundary": "^2.0.0" } }, "sha512-qGzRFNJDjFieQkl/sVOI2dUjHKRyL9dAJi2gCPGJLbJHBIkyOHxjuocpIEfbLioX+qSJpvbYdT49/YCdMznKxA=="],
+
+    "textlint-rule-max-ten/textlint-util-to-string/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.2", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.2.tgz", {}, "sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw=="],
 
     "textlint-rule-max-ten/textlint-util-to-string/structured-source": ["structured-source@4.0.0", "https://npm.flatt.tech/structured-source/-/structured-source-4.0.0.tgz", { "dependencies": { "boundary": "^2.0.0" } }, "sha512-qGzRFNJDjFieQkl/sVOI2dUjHKRyL9dAJi2gCPGJLbJHBIkyOHxjuocpIEfbLioX+qSJpvbYdT49/YCdMznKxA=="],
 
-    "textlint-rule-no-doubled-conjunctive-particle-ga/textlint-util-to-string/@textlint/ast-node-types": ["@textlint/ast-node-types@13.4.1", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-13.4.1.tgz", {}, "sha512-qrZyhCh8Ekk6nwArx3BROybm9BnX6vF7VcZbijetV/OM3yfS4rTYhoMWISmhVEP2H2re0CtWEyMl/XF+WdvVLQ=="],
+    "textlint-rule-no-doubled-conjunction/textlint-rule-helper/@textlint/ast-node-types": ["@textlint/ast-node-types@15.8.0", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-15.8.0.tgz", {}, "sha512-5CiH9COYmovWmExQgs7763DzX6Gy9zjkjJ7JxCC95wyTcjwQn/8poNF6fv3qzRlmx8CRRde8DHr9FcgAAiPzgw=="],
+
+    "textlint-rule-no-doubled-conjunction/textlint-rule-helper/structured-source": ["structured-source@4.0.0", "https://npm.flatt.tech/structured-source/-/structured-source-4.0.0.tgz", { "dependencies": { "boundary": "^2.0.0" } }, "sha512-qGzRFNJDjFieQkl/sVOI2dUjHKRyL9dAJi2gCPGJLbJHBIkyOHxjuocpIEfbLioX+qSJpvbYdT49/YCdMznKxA=="],
+
+    "textlint-rule-no-doubled-conjunctive-particle-ga/textlint-rule-helper/@textlint/ast-node-types": ["@textlint/ast-node-types@15.8.0", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-15.8.0.tgz", {}, "sha512-5CiH9COYmovWmExQgs7763DzX6Gy9zjkjJ7JxCC95wyTcjwQn/8poNF6fv3qzRlmx8CRRde8DHr9FcgAAiPzgw=="],
+
+    "textlint-rule-no-doubled-conjunctive-particle-ga/textlint-rule-helper/structured-source": ["structured-source@4.0.0", "https://npm.flatt.tech/structured-source/-/structured-source-4.0.0.tgz", { "dependencies": { "boundary": "^2.0.0" } }, "sha512-qGzRFNJDjFieQkl/sVOI2dUjHKRyL9dAJi2gCPGJLbJHBIkyOHxjuocpIEfbLioX+qSJpvbYdT49/YCdMznKxA=="],
+
+    "textlint-rule-no-doubled-conjunctive-particle-ga/textlint-util-to-string/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.2", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.2.tgz", {}, "sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw=="],
 
     "textlint-rule-no-doubled-conjunctive-particle-ga/textlint-util-to-string/structured-source": ["structured-source@4.0.0", "https://npm.flatt.tech/structured-source/-/structured-source-4.0.0.tgz", { "dependencies": { "boundary": "^2.0.0" } }, "sha512-qGzRFNJDjFieQkl/sVOI2dUjHKRyL9dAJi2gCPGJLbJHBIkyOHxjuocpIEfbLioX+qSJpvbYdT49/YCdMznKxA=="],
+
+    "textlint-rule-no-doubled-joshi/textlint-rule-helper/@textlint/ast-node-types": ["@textlint/ast-node-types@15.8.0", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-15.8.0.tgz", {}, "sha512-5CiH9COYmovWmExQgs7763DzX6Gy9zjkjJ7JxCC95wyTcjwQn/8poNF6fv3qzRlmx8CRRde8DHr9FcgAAiPzgw=="],
+
+    "textlint-rule-no-doubled-joshi/textlint-rule-helper/structured-source": ["structured-source@4.0.0", "https://npm.flatt.tech/structured-source/-/structured-source-4.0.0.tgz", { "dependencies": { "boundary": "^2.0.0" } }, "sha512-qGzRFNJDjFieQkl/sVOI2dUjHKRyL9dAJi2gCPGJLbJHBIkyOHxjuocpIEfbLioX+qSJpvbYdT49/YCdMznKxA=="],
 
     "textlint-rule-no-doubled-joshi/textlint-util-to-string/@textlint/ast-node-types": ["@textlint/ast-node-types@13.4.1", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-13.4.1.tgz", {}, "sha512-qrZyhCh8Ekk6nwArx3BROybm9BnX6vF7VcZbijetV/OM3yfS4rTYhoMWISmhVEP2H2re0CtWEyMl/XF+WdvVLQ=="],
 
     "textlint-rule-no-doubled-joshi/textlint-util-to-string/structured-source": ["structured-source@4.0.0", "https://npm.flatt.tech/structured-source/-/structured-source-4.0.0.tgz", { "dependencies": { "boundary": "^2.0.0" } }, "sha512-qGzRFNJDjFieQkl/sVOI2dUjHKRyL9dAJi2gCPGJLbJHBIkyOHxjuocpIEfbLioX+qSJpvbYdT49/YCdMznKxA=="],
 
+    "textlint-rule-no-dropping-the-ra/textlint-rule-helper/@textlint/ast-node-types": ["@textlint/ast-node-types@15.8.0", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-15.8.0.tgz", {}, "sha512-5CiH9COYmovWmExQgs7763DzX6Gy9zjkjJ7JxCC95wyTcjwQn/8poNF6fv3qzRlmx8CRRde8DHr9FcgAAiPzgw=="],
+
+    "textlint-rule-no-dropping-the-ra/textlint-rule-helper/structured-source": ["structured-source@4.0.0", "https://npm.flatt.tech/structured-source/-/structured-source-4.0.0.tgz", { "dependencies": { "boundary": "^2.0.0" } }, "sha512-qGzRFNJDjFieQkl/sVOI2dUjHKRyL9dAJi2gCPGJLbJHBIkyOHxjuocpIEfbLioX+qSJpvbYdT49/YCdMznKxA=="],
+
     "textlint-rule-no-exclamation-question-mark/@textlint/regexp-string-matcher/escape-string-regexp": ["escape-string-regexp@2.0.0", "https://npm.flatt.tech/escape-string-regexp/-/escape-string-regexp-2.0.0.tgz", {}, "sha512-UpzcLCXolUWcNu5HtVMHYdXJjArjsF9C0aNnquZYY4uW/Vu0miy5YoWvbV345HauVvcAUnpRuhMMcqTcGOY2+w=="],
-
-    "textlint-rule-preset-jtf-style/textlint-rule-prh/@types/node": ["@types/node@24.19.2", "https://npm.flatt.tech/@types/node/-/node-24.19.2.tgz", { "dependencies": { "undici-types": ">=7.24.0 <7.24.7" } }, "sha512-93d49wCWJkCyN87MxLpNN6KXPCwFw7bVUg79mGUV1OS40JGWwVCr8n61DXCSqz7CV6/VfPkb7xec7uP2M+QHWQ=="],
-
-    "textlint-rule-preset-jtf-style/textlint-rule-prh/prh": ["prh@6.1.0", "https://npm.flatt.tech/prh/-/prh-6.1.0.tgz", { "dependencies": { "commander": "^14.0.3", "diff": "^9.0.0", "js-yaml": "^4.1.0" }, "bin": { "prh": "bin/prh" } }, "sha512-FRJaF6DxCAhJwZZUkL20XmL+Fz2O79JFdcn35wdigm435A9G7WX9J5In6h6tCfmMzK/n4KVUjf68qmYMBHkqRQ=="],
 
     "textlint-rule-sentence-length/textlint-util-to-string/@textlint/ast-node-types": ["@textlint/ast-node-types@13.4.1", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-13.4.1.tgz", {}, "sha512-qrZyhCh8Ekk6nwArx3BROybm9BnX6vF7VcZbijetV/OM3yfS4rTYhoMWISmhVEP2H2re0CtWEyMl/XF+WdvVLQ=="],
 
@@ -1756,15 +1778,15 @@
 
     "textlint-tester/@textlint/textlint-plugin-text/@textlint/text-to-ast": ["@textlint/text-to-ast@13.4.1", "https://npm.flatt.tech/@textlint/text-to-ast/-/text-to-ast-13.4.1.tgz", { "dependencies": { "@textlint/ast-node-types": "^13.4.1" } }, "sha512-vCA7uMmbjRv06sEHPbwxTV5iS8OQedC5s7qwmXnWAn2LLWxg4Yp98mONPS1o4D5cPomzYyKNCSfbLwu6yJBUQA=="],
 
-    "textlint/@textlint/kernel/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.2", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.2.tgz", {}, "sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw=="],
+    "textlint/@textlint/kernel/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.3", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.3.tgz", {}, "sha512-qtQgSsxHht8QO4FS5uCvSG7fSrraZ37ZMKYS2KsIibjiqqTMMpvxwC3HnD8aKn9Rz/CdQFRTWKxEd/qT2rrq5w=="],
 
-    "textlint/@textlint/kernel/@textlint/ast-tester": ["@textlint/ast-tester@16.1.2", "https://npm.flatt.tech/@textlint/ast-tester/-/ast-tester-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2", "debug": "^4.4.3" } }, "sha512-OC38LzhkudNs4HutG04QULq8gcMaYoq/FmGETcUchCvaLX5KtYEuF01AIYvlm9w0qCvedwHALhkKjB2UdpL7kQ=="],
+    "textlint/@textlint/kernel/@textlint/ast-tester": ["@textlint/ast-tester@16.1.3", "https://npm.flatt.tech/@textlint/ast-tester/-/ast-tester-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3", "debug": "^4.4.3" } }, "sha512-Jb/JfsLcDMYrqORtvW7S4BgtErhhsT26CTQl4laSa4bc0quKBx1wAcQhFOptH7V3agFpRDawJ7wJydDMPDZ/zA=="],
 
-    "textlint/@textlint/kernel/@textlint/ast-traverse": ["@textlint/ast-traverse@16.1.2", "https://npm.flatt.tech/@textlint/ast-traverse/-/ast-traverse-16.1.2.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.2" } }, "sha512-zcAlll05FqZSkrnIi70JneLFDFSjUwCe3AR5zSdCp9Pv4If8g8ZF1PG2WsZQr+U1/Gre5jmsBHXJzpVOQzXvhQ=="],
+    "textlint/@textlint/kernel/@textlint/ast-traverse": ["@textlint/ast-traverse@16.1.3", "https://npm.flatt.tech/@textlint/ast-traverse/-/ast-traverse-16.1.3.tgz", { "dependencies": { "@textlint/ast-node-types": "16.1.3" } }, "sha512-DEOlREgWZImvasxtvERHOMFq/K0MxO7eu+HOBH6ozDRlNVa88F0kN8CcU1Y2isTOVS4IaIBK4Tcn9E4HEjMhXw=="],
 
-    "textlint/@textlint/kernel/@textlint/source-code-fixer": ["@textlint/source-code-fixer@16.1.2", "https://npm.flatt.tech/@textlint/source-code-fixer/-/source-code-fixer-16.1.2.tgz", { "dependencies": { "@textlint/types": "16.1.2", "debug": "^4.4.3" } }, "sha512-TP2pOwIovamAsV/Q9VsFX46FvsQ/PvahpzkFvwSmZVvGyA6qv0HyqimIp3QD7m8E1201edovujVKlNBmK47Ybw=="],
+    "textlint/@textlint/kernel/@textlint/source-code-fixer": ["@textlint/source-code-fixer@16.1.3", "https://npm.flatt.tech/@textlint/source-code-fixer/-/source-code-fixer-16.1.3.tgz", { "dependencies": { "@textlint/types": "16.1.3", "debug": "^4.4.3" } }, "sha512-TVO6Tly1VoXOL06mI50fBNE3kBIPGQzIOn6EMGrmQmr0j6shBGs+ezZ0zesVtNcN8J2rTf8q1ZoqhAo/a8pMqg=="],
 
-    "textlint/@textlint/types/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.2", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.2.tgz", {}, "sha512-++pb7qwrQAZrvqyhDEmRCgRHTGiYYR3HOcKmiNMhFOkDFZ+YUYcRxRWKLTcktv4Rw8xQn3NBHnIGw9hIVH9RCw=="],
+    "textlint/@textlint/types/@textlint/ast-node-types": ["@textlint/ast-node-types@16.1.3", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-16.1.3.tgz", {}, "sha512-qtQgSsxHht8QO4FS5uCvSG7fSrraZ37ZMKYS2KsIibjiqqTMMpvxwC3HnD8aKn9Rz/CdQFRTWKxEd/qT2rrq5w=="],
 
     "to-regex/extend-shallow/is-extendable": ["is-extendable@1.0.1", "https://npm.flatt.tech/is-extendable/-/is-extendable-1.0.1.tgz", { "dependencies": { "is-plain-object": "^2.0.4" } }, "sha512-arnXMxT1hhoKo9k1LZdmlNyJdDDfy2v0fXjFlmok4+i8ul/6WlbVge9bhM74OpNPQPMGUToDtz+KXa1PneJxOA=="],
 
@@ -1772,35 +1794,51 @@
 
     "@octokit/rest/@octokit/plugin-rest-endpoint-methods/@octokit/types/@octokit/openapi-types": ["@octokit/openapi-types@27.0.0", "https://npm.flatt.tech/@octokit/openapi-types/-/openapi-types-27.0.0.tgz", {}, "sha512-whrdktVs1h6gtR+09+QsNk2+FO+49j6ga1c55YZudfEG+oKJVvJLQi3zkOm5JjiUXAagWK2tI2kTGKJ2Ys7MGA=="],
 
+    "analyze-desumasu-dearu/kuromojin/@kvs/env/@kvs/indexeddb": ["@kvs/indexeddb@2.2.2", "https://npm.flatt.tech/@kvs/indexeddb/-/indexeddb-2.2.2.tgz", { "dependencies": { "@kvs/storage": "^2.2.2", "@kvs/types": "^2.2.2" } }, "sha512-h9Fom6YvbRzMHhBLZKdNNJ/bgla0aBbmVBzUBLUoeEwT3C16Yx5eGA+spUQ69ZoRbsArZufX84qX/wRbyvjtrg=="],
+
+    "analyze-desumasu-dearu/kuromojin/@kvs/env/@kvs/node-localstorage": ["@kvs/node-localstorage@2.2.2", "https://npm.flatt.tech/@kvs/node-localstorage/-/node-localstorage-2.2.2.tgz", { "dependencies": { "@kvs/storage": "^2.2.2", "@kvs/types": "^2.2.2", "app-root-path": "^3.1.0", "node-localstorage": "^2.1.6" } }, "sha512-e6r2CBWAQznaLEAmYSNNPGXUkSRP+yffSZNJYfgR4II8vjDFtGj1gByo2yk7pQsRiiId6IZ5dwDl1Tib3bNaqw=="],
+
+    "analyze-desumasu-dearu/kuromojin/@kvs/env/@kvs/storage": ["@kvs/storage@2.2.2", "https://npm.flatt.tech/@kvs/storage/-/storage-2.2.2.tgz", { "dependencies": { "@kvs/types": "^2.2.2" } }, "sha512-jThnhLTcT0w1SHzhr/PFTzzkKl+V3J6X07NyARceT02mIu5+tBWwtUhS68UNOaD7CTQ07rMFgb5UHoolies94g=="],
+
+    "analyze-desumasu-dearu/kuromojin/@kvs/env/@kvs/types": ["@kvs/types@2.2.2", "https://npm.flatt.tech/@kvs/types/-/types-2.2.2.tgz", {}, "sha512-5lmBuah+wOdypBf0O9t6BoHrnq5hX5MlhEPTDPBNKN38ayQwVc5gYgJOBR3Dg4EF7OwL+1c7JNtWXQEJXXVXlg=="],
+
+    "analyze-desumasu-dearu/kuromojin/kuromoji/zlibjs": ["zlibjs@0.3.1", "https://npm.flatt.tech/zlibjs/-/zlibjs-0.3.1.tgz", {}, "sha512-+J9RrgTKOmlxFSDHo0pI1xM6BLVUv+o0ZT9ANtCxGkjIVCCUdx9alUF8Gm+dGLKbkkkidWIHFDZHDMpfITt4+w=="],
+
     "globby/glob/minimatch/brace-expansion": ["brace-expansion@1.1.22", "https://npm.flatt.tech/brace-expansion/-/brace-expansion-1.1.22.tgz", { "dependencies": { "balanced-match": "^1.0.0", "concat-map": "0.0.1" } }, "sha512-CKLDTuSsN0+r1ThM0WkzzBI7dnPI6xEGfa/JnVYIK9JNBA1N1NyPwXVHor//NKD/y3sDxp764sZdLhFK7pH8XQ=="],
 
     "htmlparser2/domutils/dom-serializer/entities": ["entities@4.5.0", "https://npm.flatt.tech/entities/-/entities-4.5.0.tgz", {}, "sha512-V0hjH4dGPh9Ao5p0MoRY6BVqtwCjhz6vI5LT8AJ55H+4g9/4vbHx1I54fS0XuclLhDHArPQCiMjDxjaL8fPxhw=="],
 
-    "nlcst-parse-japanese/kuromojin/kuromoji/zlibjs": ["zlibjs@0.2.0", "https://npm.flatt.tech/zlibjs/-/zlibjs-0.2.0.tgz", {}, "sha512-UA5w5YE92YlkBgr2qk4G3rNrOskQqHy0b/vhlU1U+MKeEHAASJ787MiXBUUsEuHO5t0pwKZ7VOAEJMJhLXcJsg=="],
-
-    "textlint-rule-ja-hiragana-fukushi/kuromojin/kuromoji/zlibjs": ["zlibjs@0.2.0", "https://npm.flatt.tech/zlibjs/-/zlibjs-0.2.0.tgz", {}, "sha512-UA5w5YE92YlkBgr2qk4G3rNrOskQqHy0b/vhlU1U+MKeEHAASJ787MiXBUUsEuHO5t0pwKZ7VOAEJMJhLXcJsg=="],
-
-    "textlint-rule-ja-hiragana-hojodoushi/kuromojin/kuromoji/zlibjs": ["zlibjs@0.2.0", "https://npm.flatt.tech/zlibjs/-/zlibjs-0.2.0.tgz", {}, "sha512-UA5w5YE92YlkBgr2qk4G3rNrOskQqHy0b/vhlU1U+MKeEHAASJ787MiXBUUsEuHO5t0pwKZ7VOAEJMJhLXcJsg=="],
-
-    "textlint-rule-ja-hiragana-keishikimeishi/kuromojin/kuromoji/zlibjs": ["zlibjs@0.2.0", "https://npm.flatt.tech/zlibjs/-/zlibjs-0.2.0.tgz", {}, "sha512-UA5w5YE92YlkBgr2qk4G3rNrOskQqHy0b/vhlU1U+MKeEHAASJ787MiXBUUsEuHO5t0pwKZ7VOAEJMJhLXcJsg=="],
+    "textlint-rule-ja-no-redundant-expression/textlint-rule-helper/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
 
     "textlint-rule-ja-no-redundant-expression/textlint-util-to-string/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
 
+    "textlint-rule-ja-no-successive-word/kuromojin/@kvs/env/@kvs/indexeddb": ["@kvs/indexeddb@2.2.2", "https://npm.flatt.tech/@kvs/indexeddb/-/indexeddb-2.2.2.tgz", { "dependencies": { "@kvs/storage": "^2.2.2", "@kvs/types": "^2.2.2" } }, "sha512-h9Fom6YvbRzMHhBLZKdNNJ/bgla0aBbmVBzUBLUoeEwT3C16Yx5eGA+spUQ69ZoRbsArZufX84qX/wRbyvjtrg=="],
+
+    "textlint-rule-ja-no-successive-word/kuromojin/@kvs/env/@kvs/node-localstorage": ["@kvs/node-localstorage@2.2.2", "https://npm.flatt.tech/@kvs/node-localstorage/-/node-localstorage-2.2.2.tgz", { "dependencies": { "@kvs/storage": "^2.2.2", "@kvs/types": "^2.2.2", "app-root-path": "^3.1.0", "node-localstorage": "^2.1.6" } }, "sha512-e6r2CBWAQznaLEAmYSNNPGXUkSRP+yffSZNJYfgR4II8vjDFtGj1gByo2yk7pQsRiiId6IZ5dwDl1Tib3bNaqw=="],
+
+    "textlint-rule-ja-no-successive-word/kuromojin/@kvs/env/@kvs/storage": ["@kvs/storage@2.2.2", "https://npm.flatt.tech/@kvs/storage/-/storage-2.2.2.tgz", { "dependencies": { "@kvs/types": "^2.2.2" } }, "sha512-jThnhLTcT0w1SHzhr/PFTzzkKl+V3J6X07NyARceT02mIu5+tBWwtUhS68UNOaD7CTQ07rMFgb5UHoolies94g=="],
+
+    "textlint-rule-ja-no-successive-word/kuromojin/@kvs/env/@kvs/types": ["@kvs/types@2.2.2", "https://npm.flatt.tech/@kvs/types/-/types-2.2.2.tgz", {}, "sha512-5lmBuah+wOdypBf0O9t6BoHrnq5hX5MlhEPTDPBNKN38ayQwVc5gYgJOBR3Dg4EF7OwL+1c7JNtWXQEJXXVXlg=="],
+
+    "textlint-rule-ja-no-successive-word/kuromojin/kuromoji/zlibjs": ["zlibjs@0.3.1", "https://npm.flatt.tech/zlibjs/-/zlibjs-0.3.1.tgz", {}, "sha512-+J9RrgTKOmlxFSDHo0pI1xM6BLVUv+o0ZT9ANtCxGkjIVCCUdx9alUF8Gm+dGLKbkkkidWIHFDZHDMpfITt4+w=="],
+
     "textlint-rule-max-comma/textlint-util-to-string/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
+
+    "textlint-rule-max-ten/textlint-rule-helper/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
 
     "textlint-rule-max-ten/textlint-util-to-string/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
 
+    "textlint-rule-no-doubled-conjunction/textlint-rule-helper/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
+
+    "textlint-rule-no-doubled-conjunctive-particle-ga/textlint-rule-helper/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
+
     "textlint-rule-no-doubled-conjunctive-particle-ga/textlint-util-to-string/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
+
+    "textlint-rule-no-doubled-joshi/textlint-rule-helper/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
 
     "textlint-rule-no-doubled-joshi/textlint-util-to-string/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
 
-    "textlint-rule-preset-jtf-style/textlint-rule-prh/@types/node/undici-types": ["undici-types@7.24.6", "https://npm.flatt.tech/undici-types/-/undici-types-7.24.6.tgz", {}, "sha512-WRNW+sJgj5OBN4/0JpHFqtqzhpbnV0GuB+OozA9gCL7a993SmU+1JBZCzLNxYsbMfIeDL+lTsphD5jN5N+n0zg=="],
-
-    "textlint-rule-preset-jtf-style/textlint-rule-prh/prh/commander": ["commander@14.0.3", "https://npm.flatt.tech/commander/-/commander-14.0.3.tgz", {}, "sha512-H+y0Jo/T1RZ9qPP4Eh1pkcQcLRglraJaSLoyOtHxu6AapkjWVCy2Sit1QQ4x3Dng8qDlSsZEet7g5Pq06MvTgw=="],
-
-    "textlint-rule-preset-jtf-style/textlint-rule-prh/prh/diff": ["diff@9.0.0", "https://npm.flatt.tech/diff/-/diff-9.0.0.tgz", {}, "sha512-svtcdpS8CgJyqAjEQIXdb3OjhFVVYjzGAPO8WGCmRbrml64SPw/jJD4GoE98aR7r25A0XcgrK3F02yw9R/vhQw=="],
-
-    "textlint-rule-preset-jtf-style/textlint-rule-prh/prh/js-yaml": ["js-yaml@4.3.2", "https://npm.flatt.tech/js-yaml/-/js-yaml-4.3.2.tgz", { "dependencies": { "argparse": "^2.0.1" }, "bin": { "js-yaml": "bin/js-yaml.js" } }, "sha512-SFNOvSJ+Dgf/9An904Yx+CgSlIPCkIpao4qo51lpee25TIRejdH3rhR4EZMGoNx3/TP3O+wzWuiTFl4sqbltzA=="],
+    "textlint-rule-no-dropping-the-ra/textlint-rule-helper/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
 
     "textlint-rule-sentence-length/textlint-util-to-string/structured-source/boundary": ["boundary@2.0.0", "https://npm.flatt.tech/boundary/-/boundary-2.0.0.tgz", {}, "sha512-rJKn5ooC9u8q13IMCrW0RSp31pxBCHE3y9V/tp3TdWSLf8Em3p6Di4NBpfzbJge9YjjFEsD0RtFEjtvHL5VyEA=="],
 
@@ -1813,7 +1851,5 @@
     "textlint-tester/@textlint/textlint-plugin-text/@textlint/text-to-ast/@textlint/ast-node-types": ["@textlint/ast-node-types@13.4.1", "https://npm.flatt.tech/@textlint/ast-node-types/-/ast-node-types-13.4.1.tgz", {}, "sha512-qrZyhCh8Ekk6nwArx3BROybm9BnX6vF7VcZbijetV/OM3yfS4rTYhoMWISmhVEP2H2re0CtWEyMl/XF+WdvVLQ=="],
 
     "globby/glob/minimatch/brace-expansion/balanced-match": ["balanced-match@1.0.2", "https://npm.flatt.tech/balanced-match/-/balanced-match-1.0.2.tgz", {}, "sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw=="],
-
-    "textlint-rule-preset-jtf-style/textlint-rule-prh/prh/js-yaml/argparse": ["argparse@2.0.1", "https://npm.flatt.tech/argparse/-/argparse-2.0.1.tgz", {}, "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q=="],
   }
 }
