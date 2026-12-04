@@ -271,13 +271,13 @@ export async function script() {
     : await prepareFirefox(zipPrefix, options);
 
   if (existsOnChrome) {
-    console.log(`Chrome: ${version} is already submitted, skipping`);
+    logChromeStatus("Already submitted, skipping");
   } else {
     await chrome.submit();
   }
 
   if (body === undefined) {
-    console.log(`Firefox: ${version} is already submitted, skipping`);
+    logFirefoxStatus("Already submitted, skipping");
     return;
   }
 
@@ -288,5 +288,5 @@ export async function script() {
       body,
     }),
   );
-  console.log(`Firefox: submitted ${version}`);
+  logFirefoxStatus("Submitted");
 }
