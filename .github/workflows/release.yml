@@ -7,6 +7,7 @@ on:
     paths:
       - .github/workflows/release.yml
       - scripts/release/release/create_release.ts
+      - scripts/release/release/submit_to_stores.ts
       - .bun-version
       - bun.lock
       - package.json
@@ -66,11 +67,20 @@ jobs:
           bun run zip:chrome
           bun run zip:firefox
       - name: Submit to stores
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         if: env.CHANGED == 'true'
-        run: |
-          bunx wxt submit \
-               --chrome-zip dist/*-chrome.zip \
-               --firefox-zip dist/*-firefox.zip --firefox-sources-zip dist/*-sources.zip
+        with:
+          script: |
+            const {createRequire} = require('node:module')
+            const {pathToFileURL} = require('node:url')
+            const {tsImport} = createRequire(
+              `${process.env.GITHUB_WORKSPACE}/package.json`
+            )('tsx/esm/api')
+            const {script} = await tsImport(
+              './scripts/release/release/submit_to_stores.ts',
+              pathToFileURL(`${process.env.GITHUB_WORKSPACE}/`).href
+            )
+            await script()
         env:
           CHROME_API_VERSION: v2
           CHROME_EXTENSION_ID: ${{ secrets.CHROME_EXTENSION_ID }}
