@@ -6,7 +6,7 @@ on:
       - main
     paths:
       - .github/workflows/release.yml
-      - scripts/release/release/create_release.ts
+      - scripts/release/release/submit_to_stores_and_create_release.ts
       - .bun-version
       - bun.lock
       - package.json
@@ -88,7 +88,7 @@ jobs:
               `${process.env.GITHUB_WORKSPACE}/package.json`
             )('tsx/esm/api')
             const {script} = await tsImport(
-              './scripts/release/release/create_release.ts',
+              './scripts/release/release/submit_to_stores_and_create_release.ts',
               pathToFileURL(`${process.env.GITHUB_WORKSPACE}/`).href
             )
             await script(github, context)

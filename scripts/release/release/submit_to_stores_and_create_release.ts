@@ -288,16 +288,15 @@ async function submitToStores(version: string) {
   logFirefoxStatus("Submitted");
 }
 
-export async function script(
-  github: InstanceType<typeof GitHub>,
-  ctx: typeof context,
-) {
-  const tag_name: string = z
-    .string()
-    .regex(/^v\d+(\.\d+)*$/)
-    .parse(process.env.PACKAGE_VERSION);
-  await submitToStores(tag_name.slice(1));
-
+async function createRelease({
+  github,
+  ctx,
+  tag_name,
+}: {
+  github: InstanceType<typeof GitHub>;
+  ctx: typeof context;
+  tag_name: string;
+}) {
   const createReleaseParams: RestEndpointMethodTypes["repos"]["createRelease"]["parameters"] =
     {
       owner: ctx.repo.owner,
@@ -308,4 +307,19 @@ export async function script(
     };
   console.log("call repos.createRelease:", createReleaseParams);
   await github.rest.repos.createRelease(createReleaseParams);
+}
+
+export async function script(
+  github: InstanceType<typeof GitHub>,
+  ctx: typeof context,
+) {
+  const tag_name: string = z
+    .string()
+    .regex(/^v\d+(\.\d+)*$/)
+    .parse(process.env.PACKAGE_VERSION);
+
+  await submitToStores(tag_name.slice(1));
+
+  // Record the version as released only after it is submitted to both stores
+  await createRelease({ github, ctx, tag_name });
 }
