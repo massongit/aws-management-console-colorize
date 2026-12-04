@@ -39,6 +39,9 @@ In PR descriptions, omit session URLs whether or not they have a `Claude-Session
 Claude Code users can turn off its default instruction with `attribution.sessionUrl: false`.
 This repository is public, and such links must not circulate in its history.
 
+Do not force-push to a PR branch once the PR has a review.
+This preserves the chronological order of commits and reviews.
+
 ## Security
 
 This extension runs a content script inside AWS Management Console pages.
