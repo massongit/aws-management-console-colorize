@@ -20,7 +20,7 @@
     "postinstall": "wxt prepare"
   },
   "engines": {
-    "node": "26.13.1"
+    "node": "26.14.0"
   },
   "dependencies": {
     "react": "^19.0.0",
