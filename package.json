@@ -40,7 +40,7 @@
     "@types/react-dom": "19.3.0",
     "@wxt-dev/module-react": "1.2.2",
     "@wxt-dev/storage": "1.4.0",
-    "globals": "17.14.0",
+    "globals": "17.15.0",
     "jose": "6.2.19",
     "prettier": "3.10.1",
     "publish-browser-extension": "6.2.0",
