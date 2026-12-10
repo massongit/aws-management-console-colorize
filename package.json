@@ -42,7 +42,7 @@
     "@wxt-dev/storage": "1.4.0",
     "globals": "17.15.0",
     "jose": "6.2.19",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "publish-browser-extension": "6.2.0",
     "rulesync": "43.19.0",
     "simple-git": "4.1.0",
