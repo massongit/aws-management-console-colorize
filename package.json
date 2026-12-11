@@ -20,7 +20,7 @@
     "postinstall": "wxt prepare"
   },
   "engines": {
-    "node": "26.14.0"
+    "node": "26.15.0"
   },
   "dependencies": {
     "react": "^19.0.0",
@@ -35,7 +35,7 @@
     "@proofdict/textlint-rule-proofdict": "3.1.2",
     "@textlint-ja/textlint-rule-no-insert-dropping-sa": "2.0.2",
     "@types/chrome": "0.3.9",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@wxt-dev/module-react": "1.2.2",
