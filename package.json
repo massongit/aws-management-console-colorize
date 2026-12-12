@@ -41,7 +41,7 @@
     "@wxt-dev/module-react": "1.2.2",
     "@wxt-dev/storage": "1.4.0",
     "globals": "17.15.0",
-    "jose": "6.2.19",
+    "jose": "6.3.0",
     "prettier": "3.10.2",
     "publish-browser-extension": "6.2.0",
     "rulesync": "43.20.0",
