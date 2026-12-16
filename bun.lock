@@ -23,7 +23,7 @@
         "@wxt-dev/module-react": "1.2.2",
         "@wxt-dev/storage": "1.4.0",
         "globals": "17.15.0",
-        "jose": "6.3.0",
+        "jose": "6.3.1",
         "prettier": "3.10.2",
         "publish-browser-extension": "6.2.0",
         "rulesync": "44.0.0",
@@ -818,7 +818,7 @@
 
     "jiti": ["jiti@2.7.0", "https://npm.flatt.tech/jiti/-/jiti-2.7.0.tgz", { "bin": { "jiti": "lib/jiti-cli.mjs" } }, "sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ=="],
 
-    "jose": ["jose@6.3.0", "https://npm.flatt.tech/jose/-/jose-6.3.0.tgz", {}, "sha512-LlJZRLi7aBKfJWPFaikQ28HrxWWDU6a0j6zW0L/N+4rpZ5zdTWuf6QlBwGlsJufZuh/rajqt1Hx4JIZ6LaSqFg=="],
+    "jose": ["jose@6.3.1", "https://npm.flatt.tech/jose/-/jose-6.3.1.tgz", {}, "sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg=="],
 
     "js-tokens": ["js-tokens@10.0.2", "https://npm.flatt.tech/js-tokens/-/js-tokens-10.0.2.tgz", {}, "sha512-DXL98F5NsFBwDz7kcb4UUlrg9ePDgBCPjK4inUYi5gahxsTrKNW8Oh6F3WAuh7hntbP41EL/DkUYccRsDfLQLQ=="],
 
