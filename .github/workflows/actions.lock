@@ -47,7 +47,7 @@ workflows:
         - 'dev-hato/actions-diff-pr-management@b957ca856b3a29dd65b6cd3c932be45ad297f442'
     '.github/workflows/update-gitleaks.yml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'dev-hato/actions-update-gitleaks@b60b6389da2fcc6ee592475c592fd62758c9ecfd'
+        - 'dev-hato/actions-update-gitleaks@329383b346cb38b644147f698ad8d7467c0f6dbf'
 dependencies:
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'
@@ -88,9 +88,9 @@ dependencies:
         repo_id: 515961063
         uses:
             - 'dev-hato/actions-diff-pr-management@b957ca856b3a29dd65b6cd3c932be45ad297f442'
-    'dev-hato/actions-update-gitleaks@b60b6389da2fcc6ee592475c592fd62758c9ecfd':
-        ref: 'v0.0.118'
-        commit: 'sha1-b60b6389da2fcc6ee592475c592fd62758c9ecfd'
+    'dev-hato/actions-update-gitleaks@329383b346cb38b644147f698ad8d7467c0f6dbf':
+        ref: 'v0.0.119'
+        commit: 'sha1-329383b346cb38b644147f698ad8d7467c0f6dbf'
         owner_id: 68012105
         repo_id: 512097687
         uses:
